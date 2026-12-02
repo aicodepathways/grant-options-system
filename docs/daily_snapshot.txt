@@ -1,15 +1,15 @@
 # Grant Options Income System — Daily Snapshot
 
-Generated: 2026-12-01 09:08 UTC (live data)
-Generated (Pacific): Tuesday, December 01, 2026 at 01:08 AM Pacific
+Generated: 2026-12-02 11:33 UTC (live data)
+Generated (Pacific): Wednesday, December 02, 2026 at 03:33 AM Pacific
 
 Freshness note for the reader: this page refreshes several times each weekday morning, roughly 6:45 AM to noon Pacific. Exact times drift because the free scheduler queues jobs. If the date above is not today, today's first run has not completed yet; advise re-checking after 7:30 AM Pacific rather than treating it as a failure.
 
 ## Regime
-Label: ELEVATED_VOL
+Label: BENIGN_CHOP
 Decision: DEPLOY
-Size multiplier: 0.50
-  - VIX 21.34 elevated (>20.0)
+Size multiplier: 1.00
+  - SPX below slow SMA, no compression — benign chop
 
 ## Candidates
 No candidates passed scanner filters today.
