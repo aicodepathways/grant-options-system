@@ -1,7 +1,7 @@
 # Grant Options Income System — Daily Snapshot
 
-Generated: 2026-12-03 19:21 UTC (live data)
-Generated (Pacific): Thursday, December 03, 2026 at 11:21 AM Pacific
+Generated: 2026-12-03 20:20 UTC (live data)
+Generated (Pacific): Thursday, December 03, 2026 at 12:20 PM Pacific
 
 Freshness note for the reader: this page refreshes several times each weekday morning, roughly 6:45 AM to noon Pacific. Exact times drift because the free scheduler queues jobs. If the date above is not today, today's first run has not completed yet; advise re-checking after 7:30 AM Pacific rather than treating it as a failure.
 
@@ -12,131 +12,102 @@ Size multiplier: 1.00
   - SPX below slow SMA, no compression — benign chop
 
 ## Candidates
-- LLY: score 0.56, spot $1387.07, near-ATM IV 36.4%, ATR $38.99
-- INTC: score 0.54, spot $62.09, near-ATM IV 70.6%, ATR $4.46
-- XLE: score 0.46, spot $63.18, near-ATM IV 24.5%, ATR $1.30
-- CVX: score 0.45, spot $213.63, near-ATM IV 26.2%, ATR $4.49
-- MCD: score 0.40, spot $280.16, near-ATM IV 21.4%, ATR $5.75
-- XLP: score 0.36, spot $91.60, near-ATM IV 17.7%, ATR $1.38
+- LLY: score 0.56, spot $1390.14, near-ATM IV 36.3%, ATR $38.99
+- INTC: score 0.53, spot $62.58, near-ATM IV 71.3%, ATR $4.46
+- CVX: score 0.45, spot $212.80, near-ATM IV 26.5%, ATR $4.49
+- XLP: score 0.36, spot $91.54, near-ATM IV 17.9%, ATR $1.38
 
 ## Trade Proposals
-### #1: INTC BULL_PUT exp 2026-12-18 (15 DTE)
+### #1: XLP BULL_PUT exp 2026-12-24 (21 DTE)
   Mode: INCOME
-  Overall score: 38/100 (POP Fit 94, M2M Distance 16, Credit Quality 73, Liquidity 50, Resilience 7)
-  Leg: SELL Put $55.00 mid 1.14
-  Leg: BUY Put $54.00 mid 0.92
-  Spot $62.07  Credit $0.22  Width $1.00  POP 81%
-  Early-red M2M flip: $58.95 (5.03% below spot)
-  Expiration breakeven: $54.78  Resilience: 0.07
-  Exits: 50% at $0.11, 25% at $0.17
+  Overall score: 51/100 (POP Fit 71, M2M Distance 31, Credit Quality 55, Liquidity 0, Resilience 100)
+  Leg: SELL Put $89.00 mid 0.76
+  Leg: BUY Put $86.50 mid 0.34
+  Spot $91.54  Credit $0.41  Width $2.50  POP 74%
+  Early-red M2M flip: $88.80 (3.00% below spot)
+  Expiration breakeven: $88.58  Resilience: 1.00
+  Exits: 50% at $0.21, 25% at $0.31
+  Validation: VALID
+
+### #2: LLY BULL_PUT exp 2026-12-24 (21 DTE)
+  Mode: INCOME
+  Overall score: 50/100 (POP Fit 54, M2M Distance 23, Credit Quality 85, Liquidity 0, Resilience 98)
+  Leg: SELL Put $1330.00 mid 23.77
+  Leg: BUY Put $1325.00 mid 22.50
+  Spot $1390.30  Credit $1.27  Width $5.00  POP 71%
+  Early-red M2M flip: $1326.70 (4.57% below spot)
+  Expiration breakeven: $1328.72  Resilience: 0.98
+  Exits: 50% at $0.64, 25% at $0.96
+  Validation: VALID
+
+### #3: LLY BULL_PUT exp 2026-12-24 (21 DTE)
+  Mode: INCOME
+  Overall score: 50/100 (POP Fit 54, M2M Distance 23, Credit Quality 85, Liquidity 0, Resilience 98)
+  Leg: SELL Put $1330.00 mid 23.77
+  Leg: BUY Put $1325.00 mid 22.50
+  Spot $1390.30  Credit $1.27  Width $5.00  POP 71%
+  Early-red M2M flip: $1326.70 (4.57% below spot)
+  Expiration breakeven: $1328.72  Resilience: 0.98
+  Exits: 50% at $0.64, 25% at $0.96
+  Validation: VALID
+
+### #4: XLP BULL_PUT exp 2026-12-24 (21 DTE)
+  Mode: INCOME
+  Overall score: 38/100 (POP Fit 71, M2M Distance 27, Credit Quality 31, Liquidity 0, Resilience 90)
+  Leg: SELL Put $89.00 mid 0.76
+  Leg: BUY Put $85.00 mid 0.38
+  Spot $91.54  Credit $0.38  Width $4.00  POP 74%
+  Early-red M2M flip: $89.15 (2.62% below spot)
+  Expiration breakeven: $88.62  Resilience: 0.90
+  Exits: 50% at $0.19, 25% at $0.28
+  Validation: VALID
+  Flags: M2M_WARN
+
+### #5: INTC BULL_PUT exp 2026-12-24 (21 DTE)
+  Mode: INCOME
+  Overall score: 35/100 (POP Fit 98, M2M Distance 15, Credit Quality 95, Liquidity 0, Resilience 7)
+  Leg: SELL Put $55.00 mid 1.52
+  Leg: BUY Put $54.00 mid 1.20
+  Spot $62.60  Credit $0.31  Width $1.00  POP 80%
+  Early-red M2M flip: $58.90 (5.91% below spot)
+  Expiration breakeven: $54.69  Resilience: 0.07
+  Exits: 50% at $0.16, 25% at $0.24
   Validation: INVALID (resilience 0.07 at or below hard-reject floor 0.10)
   Flags: EARLY_RED_VULNERABLE
 
-### #2: INTC BULL_PUT exp 2026-12-18 (15 DTE)
+### #6: INTC BULL_PUT exp 2026-12-18 (15 DTE)
   Mode: INCOME
-  Overall score: 34/100 (POP Fit 94, M2M Distance 16, Credit Quality 61, Liquidity 38, Resilience 7)
-  Leg: SELL Put $55.00 mid 1.14
-  Leg: BUY Put $52.50 mid 0.68
-  Spot $62.07  Credit $0.46  Width $2.50  POP 81%
-  Early-red M2M flip: $58.95 (5.02% below spot)
-  Expiration breakeven: $54.54  Resilience: 0.07
-  Exits: 50% at $0.23, 25% at $0.35
-  Validation: INVALID (resilience 0.07 at or below hard-reject floor 0.10)
+  Overall score: 34/100 (POP Fit 90, M2M Distance 17, Credit Quality 47, Liquidity 50, Resilience 13)
+  Leg: SELL Put $55.00 mid 1.13
+  Leg: BUY Put $50.00 mid 0.42
+  Spot $62.60  Credit $0.71  Width $5.00  POP 82%
+  Early-red M2M flip: $59.20 (5.43% below spot)
+  Expiration breakeven: $54.29  Resilience: 0.13
+  Exits: 50% at $0.35, 25% at $0.53
+  Validation: not run
   Flags: EARLY_RED_VULNERABLE
 
-### #3: CVX BULL_PUT exp 2026-12-18 (15 DTE)
+### #7: CVX BULL_PUT exp 2026-12-18 (15 DTE)
   Mode: INCOME
-  Overall score: 30/100 (POP Fit 97, M2M Distance 14, Credit Quality 57, Liquidity 66, Resilience 7)
-  Leg: SELL Put $205.00 mid 1.56
-  Leg: BUY Put $202.50 mid 1.13
-  Spot $213.67  Credit $0.43  Width $2.50  POP 79%
-  Early-red M2M flip: $210.13 (1.66% below spot)
-  Expiration breakeven: $204.57  Resilience: 0.07
-  Exits: 50% at $0.21, 25% at $0.32
-  Validation: INVALID (resilience 0.07 at or below hard-reject floor 0.10)
-  Flags: M2M_WARN, EARLY_RED_VULNERABLE
-
-### #4: CVX BULL_PUT exp 2026-12-18 (15 DTE)
-  Mode: INCOME
-  Overall score: 30/100 (POP Fit 97, M2M Distance 14, Credit Quality 57, Liquidity 66, Resilience 7)
-  Leg: SELL Put $205.00 mid 1.56
-  Leg: BUY Put $202.50 mid 1.13
-  Spot $213.67  Credit $0.43  Width $2.50  POP 79%
-  Early-red M2M flip: $210.13 (1.66% below spot)
-  Expiration breakeven: $204.57  Resilience: 0.07
-  Exits: 50% at $0.21, 25% at $0.32
-  Validation: INVALID (resilience 0.07 at or below hard-reject floor 0.10)
-  Flags: M2M_WARN, EARLY_RED_VULNERABLE
-
-### #5: LLY BEAR_CALL exp 2026-12-18 (15 DTE)
-  Mode: INCOME
-  Overall score: 23/100 (POP Fit 70, M2M Distance 12, Credit Quality 74, Liquidity 40, Resilience 3)
-  Leg: SELL Call $1460.00 mid 15.10
-  Leg: BUY Call $1480.00 mid 10.68
-  Spot $1387.31  Credit $4.43  Width $20.00  POP 74%
-  Early-red M2M flip: $1415.82 (2.05% above spot)
-  Expiration breakeven: $1464.42  Resilience: 0.03
-  Exits: 50% at $2.21, 25% at $3.32
-  Validation: INVALID (resilience 0.03 at or below hard-reject floor 0.10)
-  Flags: M2M_WARN, EARLY_RED_VULNERABLE
-
-### #6: LLY BEAR_CALL exp 2026-12-18 (15 DTE)
-  Mode: INCOME
-  Overall score: 23/100 (POP Fit 70, M2M Distance 12, Credit Quality 74, Liquidity 40, Resilience 3)
-  Leg: SELL Call $1460.00 mid 15.10
-  Leg: BUY Call $1480.00 mid 10.68
-  Spot $1387.31  Credit $4.43  Width $20.00  POP 74%
-  Early-red M2M flip: $1415.82 (2.05% above spot)
-  Expiration breakeven: $1464.42  Resilience: 0.03
-  Exits: 50% at $2.21, 25% at $3.32
-  Validation: INVALID (resilience 0.03 at or below hard-reject floor 0.10)
-  Flags: M2M_WARN, EARLY_RED_VULNERABLE
-
-### #7: XLE BEAR_CALL exp 2026-12-24 (21 DTE)
-  Mode: INCOME
-  Overall score: 22/100 (POP Fit 58, M2M Distance 18, Credit Quality 73, Liquidity 0, Resilience 25)
-  Leg: SELL Call $65.50 mid 0.50
-  Leg: BUY Call $66.50 mid 0.28
-  Spot $63.17  Credit $0.22  Width $1.00  POP 72%
-  Early-red M2M flip: $64.69 (2.40% above spot)
-  Expiration breakeven: $65.72  Resilience: 0.25
-  Exits: 50% at $0.11, 25% at $0.16
+  Overall score: 31/100 (POP Fit 87, M2M Distance 14, Credit Quality 67, Liquidity 72, Resilience 7)
+  Leg: SELL Put $205.00 mid 1.75
+  Leg: BUY Put $202.50 mid 1.25
+  Spot $212.79  Credit $0.50  Width $2.50  POP 77%
+  Early-red M2M flip: $209.08 (1.74% below spot)
+  Expiration breakeven: $204.50  Resilience: 0.07
+  Exits: 50% at $0.25, 25% at $0.38
   Validation: not run
   Flags: M2M_WARN, EARLY_RED_VULNERABLE
 
-### #8: MCD BULL_PUT exp 2026-12-24 (21 DTE)
+### #8: CVX BULL_PUT exp 2026-12-18 (15 DTE)
   Mode: INCOME
-  Overall score: 21/100 (POP Fit 96, M2M Distance 16, Credit Quality 56, Liquidity 0, Resilience 10)
-  Leg: SELL Put $270.00 mid 1.86
-  Leg: BUY Put $265.00 mid 1.02
-  Spot $280.18  Credit $0.84  Width $5.00  POP 79%
-  Early-red M2M flip: $275.16 (1.79% below spot)
-  Expiration breakeven: $269.15  Resilience: 0.10
-  Exits: 50% at $0.42, 25% at $0.63
-  Validation: not run
-  Flags: M2M_WARN, EARLY_RED_VULNERABLE
-
-### #9: MCD BULL_PUT exp 2026-12-24 (21 DTE)
-  Mode: INCOME
-  Overall score: 21/100 (POP Fit 96, M2M Distance 16, Credit Quality 56, Liquidity 0, Resilience 10)
-  Leg: SELL Put $270.00 mid 1.86
-  Leg: BUY Put $265.00 mid 1.02
-  Spot $280.18  Credit $0.84  Width $5.00  POP 79%
-  Early-red M2M flip: $275.16 (1.79% below spot)
-  Expiration breakeven: $269.15  Resilience: 0.10
-  Exits: 50% at $0.42, 25% at $0.63
-  Validation: not run
-  Flags: M2M_WARN, EARLY_RED_VULNERABLE
-
-### #10: XLE BULL_PUT exp 2026-12-18 (15 DTE)
-  Mode: INCOME
-  Overall score: 17/100 (POP Fit 89, M2M Distance 14, Credit Quality 46, Liquidity 0, Resilience 5)
-  Leg: SELL Put $61.00 mid 0.44
-  Leg: BUY Put $59.00 mid 0.16
-  Spot $63.17  Credit $0.27  Width $2.00  POP 78%
-  Early-red M2M flip: $62.22 (1.52% below spot)
-  Expiration breakeven: $60.73  Resilience: 0.05
-  Exits: 50% at $0.14, 25% at $0.21
+  Overall score: 31/100 (POP Fit 87, M2M Distance 14, Credit Quality 67, Liquidity 72, Resilience 7)
+  Leg: SELL Put $205.00 mid 1.75
+  Leg: BUY Put $202.50 mid 1.25
+  Spot $212.79  Credit $0.50  Width $2.50  POP 77%
+  Early-red M2M flip: $209.08 (1.74% below spot)
+  Expiration breakeven: $204.50  Resilience: 0.07
+  Exits: 50% at $0.25, 25% at $0.38
   Validation: not run
   Flags: M2M_WARN, EARLY_RED_VULNERABLE
 
