@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-09T04:24:14.667849",
+  "generated_utc": "2026-12-10T03:55:00.912609",
   "regime": {
     "regime": "ELEVATED_VOL",
     "deploy": true,
     "size_mult": 0.5,
     "reasons": [
-      "VIX 21.83 elevated (>20.0)"
+      "VIX 20.73 elevated (>20.0)"
     ],
     "metrics": {
-      "vix": 21.829999923706055,
-      "vix_spike_1d_pct": -0.0614789463071525,
+      "vix": 20.729999542236328,
+      "vix_spike_1d_pct": -0.050389390073941,
       "breakout_state": "none",
-      "bb_width": 0.09124875122549075,
-      "bb_width_avg": 0.062320480664704934
+      "bb_width": 0.08864121300162234,
+      "bb_width_avg": 0.06359564698436751
     },
-    "timestamp": "2026-12-09T04:23:56.216403"
+    "timestamp": "2026-12-10T03:54:42.657470"
   },
   "candidates": [],
   "proposals": [],

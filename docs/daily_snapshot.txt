@@ -1,7 +1,7 @@
 # Grant Options Income System — Daily Snapshot
 
-Generated: 2026-12-09 04:24 UTC (live data)
-Generated (Pacific): Tuesday, December 08, 2026 at 08:24 PM Pacific
+Generated: 2026-12-10 03:55 UTC (live data)
+Generated (Pacific): Wednesday, December 09, 2026 at 07:55 PM Pacific
 
 Freshness note for the reader: this page refreshes several times each weekday morning, roughly 6:45 AM to noon Pacific. Exact times drift because the free scheduler queues jobs. If the date above is not today, today's first run has not completed yet; advise re-checking after 7:30 AM Pacific rather than treating it as a failure.
 
@@ -9,7 +9,7 @@ Freshness note for the reader: this page refreshes several times each weekday mo
 Label: ELEVATED_VOL
 Decision: DEPLOY
 Size multiplier: 0.50
-  - VIX 21.83 elevated (>20.0)
+  - VIX 20.73 elevated (>20.0)
 
 ## Candidates
 No candidates passed scanner filters today.
