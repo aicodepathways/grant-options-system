@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T03:55:00.912609",
+  "generated_utc": "2026-12-10T07:22:41.847975",
   "regime": {
     "regime": "ELEVATED_VOL",
     "deploy": true,
@@ -14,7 +14,7 @@
       "bb_width": 0.08864121300162234,
       "bb_width_avg": 0.06359564698436751
     },
-    "timestamp": "2026-12-10T03:54:42.657470"
+    "timestamp": "2026-12-10T07:22:29.436227"
   },
   "candidates": [],
   "proposals": [],
