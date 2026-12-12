@@ -1,7 +1,7 @@
 # Grant Options Income System — Daily Snapshot
 
-Generated: 2026-12-12 06:20 UTC (live data)
-Generated (Pacific): Friday, December 11, 2026 at 10:20 PM Pacific
+Generated: 2026-12-12 09:11 UTC (live data)
+Generated (Pacific): Saturday, December 12, 2026 at 01:11 AM Pacific
 
 Freshness note for the reader: this page refreshes several times each weekday morning, roughly 6:45 AM to noon Pacific. Exact times drift because the free scheduler queues jobs. If the date above is not today, today's first run has not completed yet; advise re-checking after 7:30 AM Pacific rather than treating it as a failure.
 
