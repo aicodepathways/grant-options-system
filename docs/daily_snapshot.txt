@@ -1,7 +1,7 @@
 # Grant Options Income System — Daily Snapshot
 
-Generated: 2026-12-16 21:30 UTC (live data)
-Generated (Pacific): Wednesday, December 16, 2026 at 01:30 PM Pacific
+Generated: 2026-12-16 23:47 UTC (live data)
+Generated (Pacific): Wednesday, December 16, 2026 at 03:47 PM Pacific
 
 Freshness note for the reader: this page refreshes several times each weekday morning, roughly 6:45 AM to noon Pacific. Exact times drift because the free scheduler queues jobs. If the date above is not today, today's first run has not completed yet; advise re-checking after 7:30 AM Pacific rather than treating it as a failure.
 
@@ -9,7 +9,7 @@ Freshness note for the reader: this page refreshes several times each weekday mo
 Label: ELEVATED_VOL
 Decision: DEPLOY
 Size multiplier: 0.50
-  - VIX 23.75 elevated (>20.0)
+  - VIX 23.77 elevated (>20.0)
 
 ## Candidates
 - INTC: score 0.54, spot $53.65, near-ATM IV 70.9%, ATR $3.40

@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-16T21:30:41.512162",
+  "generated_utc": "2026-12-16T23:47:12.401394",
   "regime": {
     "regime": "ELEVATED_VOL",
     "deploy": true,
     "size_mult": 0.5,
     "reasons": [
-      "VIX 23.75 elevated (>20.0)"
+      "VIX 23.77 elevated (>20.0)"
     ],
     "metrics": {
-      "vix": 23.75,
-      "vix_spike_1d_pct": -0.06496061587837723,
+      "vix": 23.770000457763672,
+      "vix_spike_1d_pct": -0.06417319626955642,
       "breakout_state": "none",
       "bb_width": 0.0906685242096971,
       "bb_width_avg": 0.0705970388243728
     },
-    "timestamp": "2026-12-16T21:30:12.218176"
+    "timestamp": "2026-12-16T23:46:55.152601"
   },
   "candidates": [
     {
@@ -205,16 +205,16 @@
         "deploy": true,
         "size_mult": 0.5,
         "reasons": [
-          "VIX 23.75 elevated (>20.0)"
+          "VIX 23.77 elevated (>20.0)"
         ],
         "metrics": {
-          "vix": 23.75,
-          "vix_spike_1d_pct": -0.06496061587837723,
+          "vix": 23.770000457763672,
+          "vix_spike_1d_pct": -0.06417319626955642,
           "breakout_state": "none",
           "bb_width": 0.0906685242096971,
           "bb_width_avg": 0.0705970388243728
         },
-        "timestamp": "2026-12-16T21:30:41.510618"
+        "timestamp": "2026-12-16T23:47:12.392710"
       },
       "flags": []
     },
@@ -233,16 +233,16 @@
         "deploy": true,
         "size_mult": 0.5,
         "reasons": [
-          "VIX 23.75 elevated (>20.0)"
+          "VIX 23.77 elevated (>20.0)"
         ],
         "metrics": {
-          "vix": 23.75,
-          "vix_spike_1d_pct": -0.06496061587837723,
+          "vix": 23.770000457763672,
+          "vix_spike_1d_pct": -0.06417319626955642,
           "breakout_state": "none",
           "bb_width": 0.0906685242096971,
           "bb_width_avg": 0.0705970388243728
         },
-        "timestamp": "2026-12-16T21:30:41.511077"
+        "timestamp": "2026-12-16T23:47:12.393380"
       },
       "flags": []
     }
