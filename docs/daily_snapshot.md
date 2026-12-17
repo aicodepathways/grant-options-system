@@ -1,7 +1,7 @@
 # Grant Options Income System — Daily Snapshot
 
-Generated: 2026-12-17 00:59 UTC (live data)
-Generated (Pacific): Wednesday, December 16, 2026 at 04:59 PM Pacific
+Generated: 2026-12-17 01:10 UTC (live data)
+Generated (Pacific): Wednesday, December 16, 2026 at 05:10 PM Pacific
 
 Freshness note for the reader: this page refreshes several times each weekday morning, roughly 6:45 AM to noon Pacific. Exact times drift because the free scheduler queues jobs. If the date above is not today, today's first run has not completed yet; advise re-checking after 7:30 AM Pacific rather than treating it as a failure.
 
@@ -12,7 +12,7 @@ Size multiplier: 0.50
   - VIX 23.77 elevated (>20.0)
 
 ## Candidates
-- INTC: score 0.52, spot $53.65, near-ATM IV 73.2%, ATR $3.40
+- INTC: score nan, spot $nan, near-ATM IV 73.2%, ATR $3.40
 
 ## Trade Proposals
 ### #1: INTC BULL_PUT exp 2026-12-31 (14 DTE)
