@@ -1,35 +1,35 @@
 {
-  "generated_utc": "2026-12-17T01:10:52.080979",
+  "generated_utc": "2026-12-17T18:12:37.425710",
   "regime": {
     "regime": "ELEVATED_VOL",
     "deploy": true,
     "size_mult": 0.5,
     "reasons": [
-      "VIX 23.77 elevated (>20.0)"
+      "VIX 20.64 elevated (>20.0)"
     ],
     "metrics": {
-      "vix": 23.770000457763672,
-      "vix_spike_1d_pct": -0.06417319626955642,
+      "vix": 20.639999389648438,
+      "vix_spike_1d_pct": -0.13167862885307285,
       "breakout_state": "none",
-      "bb_width": 0.08736445956401723,
-      "bb_width_avg": 0.06904994446632692
+      "bb_width": 0.08916684623781183,
+      "bb_width_avg": 0.07210846806115948
     },
-    "timestamp": "2026-12-17T01:10:34.055755"
+    "timestamp": "2026-12-17T18:12:17.371441"
   },
   "candidates": [
     {
       "symbol": "INTC",
       "is_index_product": false,
-      "underlying_price": NaN,
-      "avg_iv": 0.73242455078125,
-      "iv_rank": 0.6981132075471698,
-      "atr": 3.39642824445452,
-      "atr_compression_ratio": 0.6342620527391186,
-      "bb_width_compression_ratio": NaN,
+      "underlying_price": 57.83000183105469,
+      "avg_iv": 0.6674837939453127,
+      "iv_rank": 0.7685185185185185,
+      "atr": 3.4414280482700894,
+      "atr_compression_ratio": 0.6491090469408444,
+      "bb_width_compression_ratio": 0.46371664044709426,
       "expirations_in_window": [
         "2026-12-31"
       ],
-      "quality_score": NaN,
+      "quality_score": 0.5910636850361733,
       "reasons": [
         "passed all filters"
       ]
@@ -40,57 +40,57 @@
       "symbol": "INTC",
       "strategy": "BULL_PUT",
       "expiration": "2026-12-31",
-      "underlying_price": 53.65,
+      "underlying_price": 57.81010055541992,
       "legs": [
         {
           "action": "SELL",
           "right": "P",
-          "strike": 48.0,
+          "strike": 52.0,
           "expiration": "2026-12-31",
           "quantity": 1,
-          "mid": 1.135,
-          "bid": 1.1,
-          "ask": 1.17,
-          "delta": -0.20703915992531952,
-          "iv": 0.77929908203125,
-          "contract_symbol": "INTC261231P00048000"
+          "mid": 0.9550000000000001,
+          "bid": 0.92,
+          "ask": 0.99,
+          "delta": -0.1904362106634705,
+          "iv": 0.6787141503906251,
+          "contract_symbol": "INTC261231P00052000"
         },
         {
           "action": "BUY",
           "right": "P",
-          "strike": 47.0,
+          "strike": 50.0,
           "expiration": "2026-12-31",
           "quantity": 1,
-          "mid": 0.9199999999999999,
-          "bid": 0.89,
-          "ask": 0.95,
-          "delta": -0.172638511562885,
-          "iv": 0.790041162109375,
-          "contract_symbol": "INTC261231P00047000"
+          "mid": 0.61,
+          "bid": 0.6,
+          "ask": 0.62,
+          "delta": -0.12752746684054395,
+          "iv": 0.70117486328125,
+          "contract_symbol": "INTC261231P00050000"
         }
       ],
-      "credit": 0.21500000000000008,
-      "width": 1.0,
-      "max_loss": 0.7849999999999999,
-      "credit_to_width_ratio": 0.21500000000000008,
-      "pop": 0.7929608400746805,
-      "m2m_flip_price": 51.06213989257812,
-      "m2m_flip_distance_pct": 0.04823597590721122,
-      "expiration_breakeven_price": 47.785,
-      "expiration_breakeven_distance_pct": 0.10931966449207832,
-      "expected_move": 7.6957367858111185,
-      "atr": 3.39642824445452,
+      "credit": 0.3450000000000001,
+      "width": 2.0,
+      "max_loss": 1.6549999999999998,
+      "credit_to_width_ratio": 0.17250000000000004,
+      "pop": 0.8095637893365295,
+      "m2m_flip_price": 55.264748881338164,
+      "m2m_flip_distance_pct": 0.044029532030335154,
+      "expiration_breakeven_price": 51.655,
+      "expiration_breakeven_distance_pct": 0.10647102316522188,
+      "expected_move": 7.557219494339161,
+      "atr": 3.4414280482700894,
       "early_red_pl_score": 0.08333333333333333,
-      "exit_50pct_target_credit": 0.10750000000000004,
-      "exit_25pct_target_credit": 0.16125000000000006,
+      "exit_50pct_target_credit": 0.17250000000000004,
+      "exit_25pct_target_credit": 0.25875000000000004,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.848086539879063,
+      "rank_score": 1.777380198749125,
       "rank_reasons": [
-        "pop_score=0.96",
+        "pop_score=0.95",
         "m2m_score=0.15",
-        "credit_score=0.72",
-        "liquidity_score=0.37",
+        "credit_score=0.58",
+        "liquidity_score=0.47",
         "early_red_score=0.08",
         "penalty=0.45"
       ],
@@ -98,94 +98,94 @@
         "EARLY_RED_VULNERABLE"
       ],
       "metrics": {
-        "buffer_dollars": 5.09464236668178,
-        "short_delta": -0.20703915992531952,
-        "credit_to_width_ratio": 0.21500000000000008
+        "buffer_dollars": 5.162142072405134,
+        "short_delta": -0.1904362106634705,
+        "credit_to_width_ratio": 0.17250000000000004
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 96,
+        "POP Fit": 95,
         "M2M Distance": 15,
-        "Credit Quality": 72,
-        "Liquidity": 37,
+        "Credit Quality": 58,
+        "Liquidity": 47,
         "Resilience": 8,
-        "Overall": 34
+        "Overall": 32
       }
     },
     {
       "symbol": "INTC",
       "strategy": "BULL_PUT",
       "expiration": "2026-12-31",
-      "underlying_price": 53.65,
+      "underlying_price": 57.81010055541992,
       "legs": [
         {
           "action": "SELL",
           "right": "P",
-          "strike": 48.0,
+          "strike": 52.0,
           "expiration": "2026-12-31",
           "quantity": 1,
-          "mid": 1.135,
-          "bid": 1.1,
-          "ask": 1.17,
-          "delta": -0.20703915992531952,
-          "iv": 0.77929908203125,
-          "contract_symbol": "INTC261231P00048000"
+          "mid": 0.9550000000000001,
+          "bid": 0.92,
+          "ask": 0.99,
+          "delta": -0.1904362106634705,
+          "iv": 0.6787141503906251,
+          "contract_symbol": "INTC261231P00052000"
         },
         {
           "action": "BUY",
           "right": "P",
-          "strike": 46.0,
+          "strike": 51.0,
           "expiration": "2026-12-31",
           "quantity": 1,
-          "mid": 0.735,
-          "bid": 0.71,
-          "ask": 0.76,
-          "delta": -0.14172918581422633,
-          "iv": 0.79883013671875,
-          "contract_symbol": "INTC261231P00046000"
+          "mid": 0.77,
+          "bid": 0.75,
+          "ask": 0.79,
+          "delta": -0.1570441895762702,
+          "iv": 0.6909210595703126,
+          "contract_symbol": "INTC261231P00051000"
         }
       ],
-      "credit": 0.4,
-      "width": 2.0,
-      "max_loss": 1.6,
-      "credit_to_width_ratio": 0.2,
-      "pop": 0.7929608400746805,
-      "m2m_flip_price": 50.97889404296875,
-      "m2m_flip_distance_pct": 0.04978762268464588,
-      "expiration_breakeven_price": 47.6,
-      "expiration_breakeven_distance_pct": 0.1127679403541472,
-      "expected_move": 7.6957367858111185,
-      "atr": 3.39642824445452,
-      "early_red_pl_score": 0.1,
-      "exit_50pct_target_credit": 0.2,
-      "exit_25pct_target_credit": 0.30000000000000004,
+      "credit": 0.18500000000000005,
+      "width": 1.0,
+      "max_loss": 0.815,
+      "credit_to_width_ratio": 0.18500000000000005,
+      "pop": 0.8095637893365295,
+      "m2m_flip_price": 55.38318248325959,
+      "m2m_flip_distance_pct": 0.04198086578025854,
+      "expiration_breakeven_price": 51.815,
+      "expiration_breakeven_distance_pct": 0.10370334072802197,
+      "expected_move": 7.557219494339161,
+      "atr": 3.4414280482700894,
+      "early_red_pl_score": 0.06666666666666667,
+      "exit_50pct_target_credit": 0.09250000000000003,
+      "exit_25pct_target_credit": 0.13875000000000004,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.814058687133681,
+      "rank_score": 1.711954475780901,
       "rank_reasons": [
-        "pop_score=0.96",
-        "m2m_score=0.15",
-        "credit_score=0.67",
-        "liquidity_score=0.35",
-        "early_red_score=0.10",
+        "pop_score=0.95",
+        "m2m_score=0.14",
+        "credit_score=0.62",
+        "liquidity_score=0.37",
+        "early_red_score=0.07",
         "penalty=0.45"
       ],
       "flags": [
         "EARLY_RED_VULNERABLE"
       ],
       "metrics": {
-        "buffer_dollars": 5.09464236668178,
-        "short_delta": -0.20703915992531952,
-        "credit_to_width_ratio": 0.2
+        "buffer_dollars": 5.162142072405134,
+        "short_delta": -0.1904362106634705,
+        "credit_to_width_ratio": 0.18500000000000005
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 96,
-        "M2M Distance": 15,
-        "Credit Quality": 67,
-        "Liquidity": 35,
-        "Resilience": 10,
-        "Overall": 33
+        "POP Fit": 95,
+        "M2M Distance": 14,
+        "Credit Quality": 62,
+        "Liquidity": 37,
+        "Resilience": 7,
+        "Overall": 31
       }
     }
   ],
@@ -205,16 +205,16 @@
         "deploy": true,
         "size_mult": 0.5,
         "reasons": [
-          "VIX 23.77 elevated (>20.0)"
+          "VIX 20.64 elevated (>20.0)"
         ],
         "metrics": {
-          "vix": 23.770000457763672,
-          "vix_spike_1d_pct": -0.06417319626955642,
+          "vix": 20.639999389648438,
+          "vix_spike_1d_pct": -0.13167862885307285,
           "breakout_state": "none",
-          "bb_width": 0.08736445956401723,
-          "bb_width_avg": 0.06904994446632692
+          "bb_width": 0.08916684623781183,
+          "bb_width_avg": 0.07210846806115948
         },
-        "timestamp": "2026-12-17T01:10:52.072976"
+        "timestamp": "2026-12-17T18:12:37.416764"
       },
       "flags": []
     },
@@ -224,7 +224,7 @@
       "expiration": "2026-12-31",
       "valid": false,
       "reasons": [
-        "resilience 0.10 at or below hard-reject floor 0.10"
+        "resilience 0.07 at or below hard-reject floor 0.10"
       ],
       "fresh_credit": null,
       "credit_drift_pct": null,
@@ -233,16 +233,16 @@
         "deploy": true,
         "size_mult": 0.5,
         "reasons": [
-          "VIX 23.77 elevated (>20.0)"
+          "VIX 20.64 elevated (>20.0)"
         ],
         "metrics": {
-          "vix": 23.770000457763672,
-          "vix_spike_1d_pct": -0.06417319626955642,
+          "vix": 20.639999389648438,
+          "vix_spike_1d_pct": -0.13167862885307285,
           "breakout_state": "none",
-          "bb_width": 0.08736445956401723,
-          "bb_width_avg": 0.06904994446632692
+          "bb_width": 0.08916684623781183,
+          "bb_width_avg": 0.07210846806115948
         },
-        "timestamp": "2026-12-17T01:10:52.073513"
+        "timestamp": "2026-12-17T18:12:37.417807"
       },
       "flags": []
     }
