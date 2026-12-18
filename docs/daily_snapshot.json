@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T21:38:48.317146",
+  "generated_utc": "2026-12-18T23:13:33.061287",
   "regime": {
     "regime": "BENIGN_CHOP",
     "deploy": true,
@@ -15,7 +15,7 @@
       "bb_width_avg": 0.07361959184919341,
       "trend_state": "chop"
     },
-    "timestamp": "2026-12-18T21:38:20.975315"
+    "timestamp": "2026-12-18T23:13:06.368269"
   },
   "candidates": [
     {
@@ -216,7 +216,7 @@
           "bb_width_avg": 0.07361959184919341,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-18T21:38:48.314860"
+        "timestamp": "2026-12-18T23:13:33.052343"
       },
       "flags": []
     },
@@ -245,7 +245,7 @@
           "bb_width_avg": 0.07361959184919341,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-18T21:38:48.315574"
+        "timestamp": "2026-12-18T23:13:33.052877"
       },
       "flags": []
     }
