@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T19:22:42.795915",
+  "generated_utc": "2026-12-24T22:31:15.437479",
   "regime": {
     "regime": "BENIGN_TREND",
     "deploy": true,
@@ -15,7 +15,7 @@
       "bb_width_avg": 0.0790731457830629,
       "trend_state": "trend"
     },
-    "timestamp": "2026-12-24T19:22:27.254678"
+    "timestamp": "2026-12-24T22:31:00.873940"
   },
   "candidates": [
     {
@@ -558,7 +558,7 @@
           "bb_width_avg": 0.0790731457830629,
           "trend_state": "trend"
         },
-        "timestamp": "2026-12-24T19:22:42.792687"
+        "timestamp": "2026-12-24T22:31:15.428739"
       },
       "flags": []
     },
@@ -587,7 +587,7 @@
           "bb_width_avg": 0.0790731457830629,
           "trend_state": "trend"
         },
-        "timestamp": "2026-12-24T19:22:42.793230"
+        "timestamp": "2026-12-24T22:31:15.429580"
       },
       "flags": []
     },
@@ -616,7 +616,7 @@
           "bb_width_avg": 0.0790731457830629,
           "trend_state": "trend"
         },
-        "timestamp": "2026-12-24T19:22:42.793731"
+        "timestamp": "2026-12-24T22:31:15.430324"
       },
       "flags": []
     },
@@ -645,7 +645,7 @@
           "bb_width_avg": 0.0790731457830629,
           "trend_state": "trend"
         },
-        "timestamp": "2026-12-24T19:22:42.794215"
+        "timestamp": "2026-12-24T22:31:15.431037"
       },
       "flags": []
     },
@@ -675,7 +675,7 @@
           "bb_width_avg": 0.0790731457830629,
           "trend_state": "trend"
         },
-        "timestamp": "2026-12-24T19:22:42.794682"
+        "timestamp": "2026-12-24T22:31:15.431716"
       },
       "flags": []
     }
