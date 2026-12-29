@@ -1,7 +1,7 @@
 # Grant Options Income System — Daily Snapshot
 
-Generated: 2026-12-29 01:31 UTC (live data)
-Generated (Pacific): Monday, December 28, 2026 at 05:31 PM Pacific
+Generated: 2026-12-29 02:40 UTC (live data)
+Generated (Pacific): Monday, December 28, 2026 at 06:40 PM Pacific
 
 Freshness note for the reader: this page refreshes several times each weekday morning, roughly 6:45 AM to noon Pacific. Exact times drift because the free scheduler queues jobs. If the date above is not today, today's first run has not completed yet; advise re-checking after 7:30 AM Pacific rather than treating it as a failure.
 
@@ -12,12 +12,13 @@ Size multiplier: 1.00
   - SPX above slow SMA — benign trend
 
 ## Candidates
-- NVDA: score nan, spot $nan, near-ATM IV 50.0%, ATR $6.51
-- ORCL: score nan, spot $nan, near-ATM IV 51.6%, ATR $5.60
-- INTC: score nan, spot $nan, near-ATM IV 61.8%, ATR $3.10
-- GS: score nan, spot $nan, near-ATM IV 31.3%, ATR $18.19
-- MS: score nan, spot $nan, near-ATM IV 36.5%, ATR $3.64
-- UNH: score nan, spot $nan, near-ATM IV 41.3%, ATR $9.08
+- NVDA: score 0.71, spot $141.85, near-ATM IV 50.0%, ATR $6.51
+- UNH: score 0.66, spot $355.21, near-ATM IV 41.3%, ATR $9.08
+- INTC: score 0.59, spot $58.44, near-ATM IV 61.8%, ATR $3.10
+- ORCL: score 0.58, spot $117.71, near-ATM IV 51.6%, ATR $5.60
+- MS: score 0.56, spot $167.95, near-ATM IV 36.5%, ATR $3.64
+- GS: score 0.50, spot $817.37, near-ATM IV 31.3%, ATR $18.19
+- GLD: score 0.45, spot $329.02, near-ATM IV 25.8%, ATR $6.19
 
 ## Trade Proposals
 ### #1: UNH BULL_PUT exp 2027-01-15 (17 DTE)
