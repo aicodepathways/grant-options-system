@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T00:53:15.317615",
+  "generated_utc": "2026-12-30T00:59:56.143456",
   "regime": {
     "regime": "BENIGN_CHOP",
     "deploy": true,
@@ -15,7 +15,7 @@
       "bb_width_avg": 0.08211661707933197,
       "trend_state": "chop"
     },
-    "timestamp": "2026-12-30T00:53:00.261797"
+    "timestamp": "2026-12-30T00:59:33.385404"
   },
   "candidates": [
     {
@@ -75,13 +75,13 @@
       "underlying_price": 57.5,
       "avg_iv": 0.6220740917968751,
       "iv_rank": 0.3177570093457944,
-      "atr": 3.022143227713449,
-      "atr_compression_ratio": 0.6064350405115297,
+      "atr": 3.020714896065848,
+      "atr_compression_ratio": 0.6061519005550698,
       "bb_width_compression_ratio": 0.45130021227027767,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.5806157800110402,
+      "quality_score": 0.5806582510045092,
       "reasons": [
         "passed all filters"
       ]
@@ -317,7 +317,7 @@
       "expiration_breakeven_price": 51.985,
       "expiration_breakeven_distance_pct": 0.09591304347826088,
       "expected_move": 7.488994609211495,
-      "atr": 3.022143227713449,
+      "atr": 3.020714896065848,
       "early_red_pl_score": 0.06666666666666667,
       "exit_50pct_target_credit": 0.25750000000000006,
       "exit_25pct_target_credit": 0.3862500000000001,
@@ -336,7 +336,7 @@
         "EARLY_RED_VULNERABLE"
       ],
       "metrics": {
-        "buffer_dollars": 4.533214841570173,
+        "buffer_dollars": 4.531072344098773,
         "short_delta": -0.22029273280363237,
         "credit_to_width_ratio": 0.20600000000000004
       },
@@ -393,7 +393,7 @@
       "expiration_breakeven_price": 51.985,
       "expiration_breakeven_distance_pct": 0.09591304347826088,
       "expected_move": 7.488994609211495,
-      "atr": 3.022143227713449,
+      "atr": 3.020714896065848,
       "early_red_pl_score": 0.06666666666666667,
       "exit_50pct_target_credit": 0.25750000000000006,
       "exit_25pct_target_credit": 0.3862500000000001,
@@ -412,7 +412,7 @@
         "EARLY_RED_VULNERABLE"
       ],
       "metrics": {
-        "buffer_dollars": 4.533214841570173,
+        "buffer_dollars": 4.531072344098773,
         "short_delta": -0.22029273280363237,
         "credit_to_width_ratio": 0.20600000000000004
       },
@@ -913,7 +913,7 @@
           "bb_width_avg": 0.08211661707933197,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T00:53:15.314130"
+        "timestamp": "2026-12-30T00:59:56.130101"
       },
       "flags": []
     },
@@ -942,7 +942,7 @@
           "bb_width_avg": 0.08211661707933197,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T00:53:15.314776"
+        "timestamp": "2026-12-30T00:59:56.131241"
       },
       "flags": []
     },
@@ -971,7 +971,7 @@
           "bb_width_avg": 0.08211661707933197,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T00:53:15.315397"
+        "timestamp": "2026-12-30T00:59:56.132353"
       },
       "flags": []
     },
@@ -1000,7 +1000,7 @@
           "bb_width_avg": 0.08211661707933197,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T00:53:15.316004"
+        "timestamp": "2026-12-30T00:59:56.133440"
       },
       "flags": []
     },
@@ -1029,7 +1029,7 @@
           "bb_width_avg": 0.08211661707933197,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T00:53:15.316579"
+        "timestamp": "2026-12-30T00:59:56.134558"
       },
       "flags": []
     }
