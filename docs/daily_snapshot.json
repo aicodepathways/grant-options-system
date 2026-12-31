@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T00:33:05.994946",
+  "generated_utc": "2026-12-31T00:43:39.025305",
   "regime": {
     "regime": "BENIGN_CHOP",
     "deploy": true,
@@ -15,7 +15,7 @@
       "bb_width_avg": 0.08340130735949464,
       "trend_state": "chop"
     },
-    "timestamp": "2026-12-31T00:32:52.186739"
+    "timestamp": "2026-12-31T00:43:11.998324"
   },
   "candidates": [
     {
@@ -926,7 +926,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-31T00:33:05.987238"
+        "timestamp": "2026-12-31T00:43:39.019984"
       },
       "flags": [
         "wide spread on C 482.5: 24.7%"
@@ -957,7 +957,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-31T00:33:05.987819"
+        "timestamp": "2026-12-31T00:43:39.021088"
       },
       "flags": [
         "wide spread on C 482.5: 24.7%"
@@ -988,7 +988,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-31T00:33:05.988360"
+        "timestamp": "2026-12-31T00:43:39.022118"
       },
       "flags": []
     },
@@ -1017,7 +1017,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-31T00:33:05.988834"
+        "timestamp": "2026-12-31T00:43:39.023042"
       },
       "flags": []
     },
@@ -1046,7 +1046,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-31T00:33:05.989311"
+        "timestamp": "2026-12-31T00:43:39.023963"
       },
       "flags": []
     }
