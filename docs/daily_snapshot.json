@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T20:24:19.847000",
+  "generated_utc": "2026-12-31T23:12:24.282392",
   "regime": {
     "regime": "BENIGN_CHOP",
     "deploy": true,
@@ -8,29 +8,29 @@
       "SPX below slow SMA, no compression \u2014 benign chop"
     ],
     "metrics": {
-      "vix": 18.149999618530273,
-      "vix_spike_1d_pct": 0.07907252959792364,
+      "vix": 17.690000534057617,
+      "vix_spike_1d_pct": 0.05172418876446897,
       "breakout_state": "none",
-      "bb_width": 0.08956210211707794,
-      "bb_width_avg": 0.08459298707172866,
+      "bb_width": 0.08956463166671298,
+      "bb_width_avg": 0.08459305031047025,
       "trend_state": "chop"
     },
-    "timestamp": "2026-12-31T20:23:51.664814"
+    "timestamp": "2026-12-31T23:11:49.591586"
   },
   "candidates": [
     {
       "symbol": "NVDA",
       "is_index_product": false,
-      "underlying_price": 135.10000610351562,
-      "avg_iv": 0.5125170819091797,
-      "iv_rank": 0.7522935779816514,
+      "underlying_price": 134.85000610351562,
+      "avg_iv": 0.5042163836669922,
+      "iv_rank": 0.75,
       "atr": 6.0928546360560825,
       "atr_compression_ratio": 0.6319124885736402,
-      "bb_width_compression_ratio": 0.6223130036336185,
+      "bb_width_compression_ratio": 0.6223334375966078,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.7343072015793501,
+      "quality_score": 0.7428993132792405,
       "reasons": [
         "passed all filters"
       ]
@@ -38,50 +38,16 @@
     {
       "symbol": "SMH",
       "is_index_product": false,
-      "underlying_price": 431.3800048828125,
-      "avg_iv": 0.4438532177734375,
-      "iv_rank": 0.6513761467889908,
+      "underlying_price": 431.0400085449219,
+      "avg_iv": 0.4292049267578125,
+      "iv_rank": 0.6481481481481481,
       "atr": 17.446426391601562,
       "atr_compression_ratio": 0.7150409099845294,
-      "bb_width_compression_ratio": 0.7134753409702336,
+      "bb_width_compression_ratio": 0.713814608778031,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.6998862958234513,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "UNH",
-      "is_index_product": false,
-      "underlying_price": 348.9599914550781,
-      "avg_iv": 0.42560388854980474,
-      "iv_rank": 0.3577981651376147,
-      "atr": 7.497144426618304,
-      "atr_compression_ratio": 0.6066275327444256,
-      "bb_width_compression_ratio": 0.5008273709599035,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.6843556768840133,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "is_index_product": false,
-      "underlying_price": 157.61000061035156,
-      "avg_iv": 0.4823049816894531,
-      "iv_rank": 0.5321100917431193,
-      "atr": 6.184999738420759,
-      "atr_compression_ratio": 0.738376500985258,
-      "bb_width_compression_ratio": 0.8683550305960928,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.6809398806663928,
+      "quality_score": 0.6835761232239439,
       "reasons": [
         "passed all filters"
       ]
@@ -89,16 +55,16 @@
     {
       "symbol": "CAT",
       "is_index_product": false,
-      "underlying_price": 567.97998046875,
-      "avg_iv": 0.3878997978210449,
-      "iv_rank": 0.45871559633027525,
-      "atr": 13.849761962890625,
-      "atr_compression_ratio": 0.5289628552436868,
-      "bb_width_compression_ratio": 0.6174766861457394,
+      "underlying_price": 567.739990234375,
+      "avg_iv": 0.3866485896301269,
+      "iv_rank": 0.4537037037037037,
+      "atr": 13.871189662388392,
+      "atr_compression_ratio": 0.5297725704899235,
+      "bb_width_compression_ratio": 0.6174709285142583,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.653041190509945,
+      "quality_score": 0.650821357998911,
       "reasons": [
         "passed all filters"
       ]
@@ -106,67 +72,16 @@
     {
       "symbol": "TSLA",
       "is_index_product": false,
-      "underlying_price": 391.04998779296875,
-      "avg_iv": 0.44070993865966795,
-      "iv_rank": 0.43119266055045874,
-      "atr": 12.508573259626116,
-      "atr_compression_ratio": 0.7110912453313242,
-      "bb_width_compression_ratio": 0.9888943640690713,
+      "underlying_price": 389.989990234375,
+      "avg_iv": 0.4421747677612305,
+      "iv_rank": 0.4351851851851852,
+      "atr": 12.617536272321429,
+      "atr_compression_ratio": 0.7171967568698485,
+      "bb_width_compression_ratio": 0.9876721947920611,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.6227532993059981,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "MS",
-      "is_index_product": false,
-      "underlying_price": 163.3350067138672,
-      "avg_iv": 0.3709779699707031,
-      "iv_rank": 0.3486238532110092,
-      "atr": 3.002141680036272,
-      "atr_compression_ratio": 0.5693500718236617,
-      "bb_width_compression_ratio": 0.6849599304900406,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.6021233529876608,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "NKE",
-      "is_index_product": false,
-      "underlying_price": 32.32500076293945,
-      "avg_iv": 0.3452213916015625,
-      "iv_rank": 0.6972477064220184,
-      "atr": 0.9240281241280692,
-      "atr_compression_ratio": 0.7120535476006019,
-      "bb_width_compression_ratio": 0.7964060825959314,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.5885566331585823,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "ORCL",
-      "is_index_product": false,
-      "underlying_price": 110.87999725341797,
-      "avg_iv": 0.5321091711425782,
-      "iv_rank": 0.5137614678899083,
-      "atr": 5.4892153058733255,
-      "atr_compression_ratio": 0.7415325635498952,
-      "bb_width_compression_ratio": 1.2326916325735486,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.5694284064575779,
+      "quality_score": 0.624197184925201,
       "reasons": [
         "passed all filters"
       ]
@@ -174,16 +89,33 @@
     {
       "symbol": "BAC",
       "is_index_product": false,
-      "underlying_price": 46.470001220703125,
-      "avg_iv": 0.36450830810546875,
-      "iv_rank": 0.44036697247706424,
+      "underlying_price": 46.4900016784668,
+      "avg_iv": 0.3786683227539062,
+      "iv_rank": 0.4444444444444444,
       "atr": 0.8021430969238281,
       "atr_compression_ratio": 0.6985223722354856,
-      "bb_width_compression_ratio": 0.8756582717192639,
+      "bb_width_compression_ratio": 0.8758173011710786,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.5609368964688519,
+      "quality_score": 0.5767739093906579,
+      "reasons": [
+        "passed all filters"
+      ]
+    },
+    {
+      "symbol": "ORCL",
+      "is_index_product": false,
+      "underlying_price": 111.04000091552734,
+      "avg_iv": 0.5305222729492187,
+      "iv_rank": 0.5,
+      "atr": 5.4892153058733255,
+      "atr_compression_ratio": 0.7415325635498952,
+      "bb_width_compression_ratio": 1.2327888851957935,
+      "expirations_in_window": [
+        "2027-01-15"
+      ],
+      "quality_score": 0.5690585656659112,
       "reasons": [
         "passed all filters"
       ]
@@ -191,16 +123,16 @@
     {
       "symbol": "AMD",
       "is_index_product": false,
-      "underlying_price": 466.1676025390625,
-      "avg_iv": 0.6165809826660158,
-      "iv_rank": 0.5412844036697247,
+      "underlying_price": 466.3699951171875,
+      "avg_iv": 0.6026040716552736,
+      "iv_rank": 0.5370370370370371,
       "atr": 25.74570574079241,
       "atr_compression_ratio": 0.6774985657477314,
-      "bb_width_compression_ratio": 0.8294728351796515,
+      "bb_width_compression_ratio": 0.8294991818550391,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.5526751229248728,
+      "quality_score": 0.56708612394023,
       "reasons": [
         "passed all filters"
       ]
@@ -208,16 +140,16 @@
     {
       "symbol": "GOOGL",
       "is_index_product": false,
-      "underlying_price": 280.7900085449219,
-      "avg_iv": 0.33420465606689453,
-      "iv_rank": 0.3853211009174312,
-      "atr": 7.365713936941964,
-      "atr_compression_ratio": 0.7118163730666418,
-      "bb_width_compression_ratio": 0.6954854182734495,
+      "underlying_price": 281.25,
+      "avg_iv": 0.3434513897705078,
+      "iv_rank": 0.3888888888888889,
+      "atr": 7.366426740373884,
+      "atr_compression_ratio": 0.7118842770291952,
+      "bb_width_compression_ratio": 0.6953251458068177,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.5450771414317181,
+      "quality_score": 0.5555841858146321,
       "reasons": [
         "passed all filters"
       ]
@@ -225,33 +157,16 @@
     {
       "symbol": "MSFT",
       "is_index_product": false,
-      "underlying_price": 457.0369873046875,
-      "avg_iv": 0.32092964233398436,
-      "iv_rank": 0.6146788990825688,
-      "atr": 10.228563581194196,
-      "atr_compression_ratio": 0.6806265881580541,
-      "bb_width_compression_ratio": 0.9045734224735799,
+      "underlying_price": 457.30999755859375,
+      "avg_iv": 0.32416447326660147,
+      "iv_rank": 0.6111111111111112,
+      "atr": 10.227135794503349,
+      "atr_compression_ratio": 0.6805328738372473,
+      "bb_width_compression_ratio": 0.9048143955763821,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.5384999096273156,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "WFC",
-      "is_index_product": false,
-      "underlying_price": 77.92009735107422,
-      "avg_iv": 0.3618227880859375,
-      "iv_rank": 0.43119266055045874,
-      "atr": 1.359285627092634,
-      "atr_compression_ratio": 0.678929847817152,
-      "bb_width_compression_ratio": 1.0403071730816962,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.5349101946556742,
+      "quality_score": 0.5414263166955777,
       "reasons": [
         "passed all filters"
       ]
@@ -259,33 +174,16 @@
     {
       "symbol": "JPM",
       "is_index_product": false,
-      "underlying_price": 305.4100036621094,
-      "avg_iv": 0.30615928222656247,
-      "iv_rank": 0.6422018348623854,
+      "underlying_price": 305.2900085449219,
+      "avg_iv": 0.31052325225830074,
+      "iv_rank": 0.6481481481481481,
       "atr": 4.795002528599331,
       "atr_compression_ratio": 0.6625911386359838,
-      "bb_width_compression_ratio": 0.9376156904987595,
+      "bb_width_compression_ratio": 0.9377608991354602,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.5244707855646751,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "EEM",
-      "is_index_product": false,
-      "underlying_price": 56.41510009765625,
-      "avg_iv": 0.25440198730468755,
-      "iv_rank": 0.48623853211009177,
-      "atr": 0.9662145887102399,
-      "atr_compression_ratio": 0.6782173900237277,
-      "bb_width_compression_ratio": 0.7329913030163838,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.47368738526554516,
+      "quality_score": 0.530040611296214,
       "reasons": [
         "passed all filters"
       ]
@@ -293,50 +191,16 @@
     {
       "symbol": "GLD",
       "is_index_product": false,
-      "underlying_price": 327.5398864746094,
-      "avg_iv": 0.2716747637939453,
-      "iv_rank": 0.44954128440366975,
+      "underlying_price": 326.8800048828125,
+      "avg_iv": 0.2672802764892578,
+      "iv_rank": 0.4351851851851852,
       "atr": 5.129294259207589,
       "atr_compression_ratio": 0.7250324069742116,
-      "bb_width_compression_ratio": 0.7774756915550732,
+      "bb_width_compression_ratio": 0.7812067031429929,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.47308933889002186,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "SCHW",
-      "is_index_product": false,
-      "underlying_price": 92.4000015258789,
-      "avg_iv": 0.25171646728515623,
-      "iv_rank": 0.6146788990825688,
-      "atr": 1.5643065316336495,
-      "atr_compression_ratio": 0.7291830121268255,
-      "bb_width_compression_ratio": 1.1806838545291456,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.41526261578646556,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "XLF",
-      "is_index_product": false,
-      "underlying_price": 54.93000030517578,
-      "avg_iv": 0.1753012158203125,
-      "iv_rank": 0.6697247706422018,
-      "atr": 0.6342849731445312,
-      "atr_compression_ratio": 0.7025865354375963,
-      "bb_width_compression_ratio": 0.9629146271809466,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.37788100439465455,
+      "quality_score": 0.46564374747939774,
       "reasons": [
         "passed all filters"
       ]
@@ -344,16 +208,16 @@
     {
       "symbol": "AAPL",
       "is_index_product": false,
-      "underlying_price": 337.30999755859375,
-      "avg_iv": 0.23072058349609376,
-      "iv_rank": 0.3577981651376147,
+      "underlying_price": 337.3299865722656,
+      "avg_iv": 0.23255161987304684,
+      "iv_rank": 0.3611111111111111,
       "atr": 5.621130807059152,
       "atr_compression_ratio": 0.7469095291475469,
-      "bb_width_compression_ratio": 1.212214624042659,
+      "bb_width_compression_ratio": 1.2121347112717067,
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.3467309609417507,
+      "quality_score": 0.34921177508244444,
       "reasons": [
         "passed all filters"
       ]
@@ -361,158 +225,10 @@
   ],
   "proposals": [
     {
-      "symbol": "SMH",
-      "strategy": "BEAR_CALL",
-      "expiration": "2027-01-15",
-      "underlying_price": 431.4100036621094,
-      "legs": [
-        {
-          "action": "SELL",
-          "right": "C",
-          "strike": 460.0,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "mid": 4.4,
-          "bid": 4.3,
-          "ask": 4.5,
-          "delta": 0.227111385074172,
-          "iv": 0.39014281738281253,
-          "contract_symbol": "SMH270115C00460000"
-        },
-        {
-          "action": "BUY",
-          "right": "C",
-          "strike": 462.5,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "mid": 3.675,
-          "bid": 3.35,
-          "ask": 4.0,
-          "delta": 0.20666530824321772,
-          "iv": 0.389654541015625,
-          "contract_symbol": "SMH270115C00462500"
-        }
-      ],
-      "credit": 0.7250000000000005,
-      "width": 2.5,
-      "max_loss": 1.7749999999999995,
-      "credit_to_width_ratio": 0.2900000000000002,
-      "pop": 0.772888614925828,
-      "m2m_flip_price": 450.87843386735767,
-      "m2m_flip_distance_pct": 0.04512744266471956,
-      "expiration_breakeven_price": 460.725,
-      "expiration_breakeven_distance_pct": 0.06795159150006835,
-      "expected_move": 38.81760902288414,
-      "atr": 17.446426391601562,
-      "early_red_pl_score": 0.45,
-      "exit_50pct_target_credit": 0.36250000000000027,
-      "exit_25pct_target_credit": 0.5437500000000004,
-      "est_days_to_50pct": 7,
-      "est_days_to_25pct": 3,
-      "rank_score": 2.5554671063389263,
-      "rank_reasons": [
-        "pop_score=0.86",
-        "m2m_score=0.22",
-        "credit_score=0.97",
-        "liquidity_score=0.00",
-        "early_red_score=0.45",
-        "penalty=0.15"
-      ],
-      "flags": [],
-      "metrics": {
-        "buffer_dollars": 26.169639587402344,
-        "short_delta": 0.227111385074172,
-        "credit_to_width_ratio": 0.2900000000000002
-      },
-      "mode": "income",
-      "score_card": {
-        "POP Fit": 86,
-        "M2M Distance": 22,
-        "Credit Quality": 97,
-        "Liquidity": 0,
-        "Resilience": 45,
-        "Overall": 46
-      }
-    },
-    {
-      "symbol": "SMH",
-      "strategy": "BEAR_CALL",
-      "expiration": "2027-01-15",
-      "underlying_price": 431.4100036621094,
-      "legs": [
-        {
-          "action": "SELL",
-          "right": "C",
-          "strike": 460.0,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "mid": 4.4,
-          "bid": 4.3,
-          "ask": 4.5,
-          "delta": 0.227111385074172,
-          "iv": 0.39014281738281253,
-          "contract_symbol": "SMH270115C00460000"
-        },
-        {
-          "action": "BUY",
-          "right": "C",
-          "strike": 462.5,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "mid": 3.675,
-          "bid": 3.35,
-          "ask": 4.0,
-          "delta": 0.20666530824321772,
-          "iv": 0.389654541015625,
-          "contract_symbol": "SMH270115C00462500"
-        }
-      ],
-      "credit": 0.7250000000000005,
-      "width": 2.5,
-      "max_loss": 1.7749999999999995,
-      "credit_to_width_ratio": 0.2900000000000002,
-      "pop": 0.772888614925828,
-      "m2m_flip_price": 450.87843386735767,
-      "m2m_flip_distance_pct": 0.04512744266471956,
-      "expiration_breakeven_price": 460.725,
-      "expiration_breakeven_distance_pct": 0.06795159150006835,
-      "expected_move": 38.81760902288414,
-      "atr": 17.446426391601562,
-      "early_red_pl_score": 0.45,
-      "exit_50pct_target_credit": 0.36250000000000027,
-      "exit_25pct_target_credit": 0.5437500000000004,
-      "est_days_to_50pct": 7,
-      "est_days_to_25pct": 3,
-      "rank_score": 2.5554671063389263,
-      "rank_reasons": [
-        "pop_score=0.86",
-        "m2m_score=0.22",
-        "credit_score=0.97",
-        "liquidity_score=0.00",
-        "early_red_score=0.45",
-        "penalty=0.15"
-      ],
-      "flags": [],
-      "metrics": {
-        "buffer_dollars": 26.169639587402344,
-        "short_delta": 0.227111385074172,
-        "credit_to_width_ratio": 0.2900000000000002
-      },
-      "mode": "income",
-      "score_card": {
-        "POP Fit": 86,
-        "M2M Distance": 22,
-        "Credit Quality": 97,
-        "Liquidity": 0,
-        "Resilience": 45,
-        "Overall": 46
-      }
-    },
-    {
       "symbol": "NVDA",
       "strategy": "BULL_PUT",
       "expiration": "2027-01-15",
-      "underlying_price": 135.09500122070312,
+      "underlying_price": 134.85000610351562,
       "legs": [
         {
           "action": "SELL",
@@ -520,11 +236,11 @@
           "strike": 125.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 2.1500000000000004,
-          "bid": 2.14,
-          "ask": 2.16,
-          "delta": -0.21765799766177163,
-          "iv": 0.5407760766601564,
+          "mid": 2.06,
+          "bid": 2.02,
+          "ask": 2.1,
+          "delta": -0.21623657438411692,
+          "iv": 0.5236864038085938,
           "contract_symbol": "NVDA270115P00125000"
         },
         {
@@ -533,36 +249,36 @@
           "strike": 120.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 1.225,
-          "bid": 1.22,
-          "ask": 1.23,
-          "delta": -0.13244499456298353,
-          "iv": 0.5610395458984375,
+          "mid": 1.1749999999999998,
+          "bid": 1.16,
+          "ask": 1.19,
+          "delta": -0.13078496408331208,
+          "iv": 0.5478560839843751,
           "contract_symbol": "NVDA270115P00120000"
         }
       ],
-      "credit": 0.9250000000000003,
+      "credit": 0.8850000000000002,
       "width": 5.0,
-      "max_loss": 4.074999999999999,
-      "credit_to_width_ratio": 0.18500000000000005,
-      "pop": 0.7823420023382284,
-      "m2m_flip_price": 130.4215650917031,
-      "m2m_flip_distance_pct": 0.03459370137141566,
-      "expiration_breakeven_price": 124.075,
-      "expiration_breakeven_distance_pct": 0.08157223525021384,
-      "expected_move": 14.036111892111853,
+      "max_loss": 4.115,
+      "credit_to_width_ratio": 0.17700000000000005,
+      "pop": 0.7837634256158831,
+      "m2m_flip_price": 130.37449760828167,
+      "m2m_flip_distance_pct": 0.03318878971201822,
+      "expiration_breakeven_price": 124.115,
+      "expiration_breakeven_distance_pct": 0.07960701236657758,
+      "expected_move": 13.783741538727705,
       "atr": 6.0928546360560825,
       "early_red_pl_score": 0.06666666666666667,
-      "exit_50pct_target_credit": 0.46250000000000013,
-      "exit_25pct_target_credit": 0.6937500000000002,
+      "exit_50pct_target_credit": 0.4425000000000001,
+      "exit_25pct_target_credit": 0.6637500000000002,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 2.1104863331236485,
+      "rank_score": 1.8978128284879754,
       "rank_reasons": [
-        "pop_score=0.91",
-        "m2m_score=0.15",
-        "credit_score=0.62",
-        "liquidity_score=0.91",
+        "pop_score=0.92",
+        "m2m_score=0.14",
+        "credit_score=0.59",
+        "liquidity_score=0.68",
         "early_red_score=0.07",
         "penalty=0.45"
       ],
@@ -571,24 +287,24 @@
       ],
       "metrics": {
         "buffer_dollars": 9.139281954084124,
-        "short_delta": -0.21765799766177163,
-        "credit_to_width_ratio": 0.18500000000000005
+        "short_delta": -0.21623657438411692,
+        "credit_to_width_ratio": 0.17700000000000005
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 91,
-        "M2M Distance": 15,
-        "Credit Quality": 62,
-        "Liquidity": 91,
+        "POP Fit": 92,
+        "M2M Distance": 14,
+        "Credit Quality": 59,
+        "Liquidity": 68,
         "Resilience": 7,
-        "Overall": 38
+        "Overall": 35
       }
     },
     {
       "symbol": "NVDA",
       "strategy": "BULL_PUT",
       "expiration": "2027-01-15",
-      "underlying_price": 135.09500122070312,
+      "underlying_price": 134.85000610351562,
       "legs": [
         {
           "action": "SELL",
@@ -596,11 +312,11 @@
           "strike": 125.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 2.1500000000000004,
-          "bid": 2.14,
-          "ask": 2.16,
-          "delta": -0.21765799766177163,
-          "iv": 0.5407760766601564,
+          "mid": 2.06,
+          "bid": 2.02,
+          "ask": 2.1,
+          "delta": -0.21623657438411692,
+          "iv": 0.5236864038085938,
           "contract_symbol": "NVDA270115P00125000"
         },
         {
@@ -609,36 +325,36 @@
           "strike": 120.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 1.225,
-          "bid": 1.22,
-          "ask": 1.23,
-          "delta": -0.13244499456298353,
-          "iv": 0.5610395458984375,
+          "mid": 1.1749999999999998,
+          "bid": 1.16,
+          "ask": 1.19,
+          "delta": -0.13078496408331208,
+          "iv": 0.5478560839843751,
           "contract_symbol": "NVDA270115P00120000"
         }
       ],
-      "credit": 0.9250000000000003,
+      "credit": 0.8850000000000002,
       "width": 5.0,
-      "max_loss": 4.074999999999999,
-      "credit_to_width_ratio": 0.18500000000000005,
-      "pop": 0.7823420023382284,
-      "m2m_flip_price": 130.4215650917031,
-      "m2m_flip_distance_pct": 0.03459370137141566,
-      "expiration_breakeven_price": 124.075,
-      "expiration_breakeven_distance_pct": 0.08157223525021384,
-      "expected_move": 14.036111892111853,
+      "max_loss": 4.115,
+      "credit_to_width_ratio": 0.17700000000000005,
+      "pop": 0.7837634256158831,
+      "m2m_flip_price": 130.37449760828167,
+      "m2m_flip_distance_pct": 0.03318878971201822,
+      "expiration_breakeven_price": 124.115,
+      "expiration_breakeven_distance_pct": 0.07960701236657758,
+      "expected_move": 13.783741538727705,
       "atr": 6.0928546360560825,
       "early_red_pl_score": 0.06666666666666667,
-      "exit_50pct_target_credit": 0.46250000000000013,
-      "exit_25pct_target_credit": 0.6937500000000002,
+      "exit_50pct_target_credit": 0.4425000000000001,
+      "exit_25pct_target_credit": 0.6637500000000002,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 2.1104863331236485,
+      "rank_score": 1.8978128284879754,
       "rank_reasons": [
-        "pop_score=0.91",
-        "m2m_score=0.15",
-        "credit_score=0.62",
-        "liquidity_score=0.91",
+        "pop_score=0.92",
+        "m2m_score=0.14",
+        "credit_score=0.59",
+        "liquidity_score=0.68",
         "early_red_score=0.07",
         "penalty=0.45"
       ],
@@ -647,176 +363,24 @@
       ],
       "metrics": {
         "buffer_dollars": 9.139281954084124,
-        "short_delta": -0.21765799766177163,
-        "credit_to_width_ratio": 0.18500000000000005
+        "short_delta": -0.21623657438411692,
+        "credit_to_width_ratio": 0.17700000000000005
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 91,
-        "M2M Distance": 15,
-        "Credit Quality": 62,
-        "Liquidity": 91,
+        "POP Fit": 92,
+        "M2M Distance": 14,
+        "Credit Quality": 59,
+        "Liquidity": 68,
         "Resilience": 7,
-        "Overall": 38
-      }
-    },
-    {
-      "symbol": "AMD",
-      "strategy": "BULL_PUT",
-      "expiration": "2027-01-15",
-      "underlying_price": 466.010009765625,
-      "legs": [
-        {
-          "action": "SELL",
-          "right": "P",
-          "strike": 420.0,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "mid": 8.05,
-          "bid": 7.8,
-          "ask": 8.3,
-          "delta": -0.19647053358710886,
-          "iv": 0.6630893066406252,
-          "contract_symbol": "AMD270115P00420000"
-        },
-        {
-          "action": "BUY",
-          "right": "P",
-          "strike": 410.0,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "mid": 5.925,
-          "bid": 5.8,
-          "ask": 6.05,
-          "delta": -0.15190436473879165,
-          "iv": 0.6669955175781253,
-          "contract_symbol": "AMD270115P00410000"
-        }
-      ],
-      "credit": 2.125000000000001,
-      "width": 10.0,
-      "max_loss": 7.874999999999999,
-      "credit_to_width_ratio": 0.21250000000000008,
-      "pop": 0.8035294664128911,
-      "m2m_flip_price": 445.43693975172937,
-      "m2m_flip_distance_pct": 0.04414727062245433,
-      "expiration_breakeven_price": 417.875,
-      "expiration_breakeven_distance_pct": 0.10329179364587901,
-      "expected_move": 58.248476149415566,
-      "atr": 25.74570574079241,
-      "early_red_pl_score": 0.08333333333333333,
-      "exit_50pct_target_credit": 1.0625000000000004,
-      "exit_25pct_target_credit": 1.5937500000000007,
-      "est_days_to_50pct": 7,
-      "est_days_to_25pct": 3,
-      "rank_score": 1.958925752377201,
-      "rank_reasons": [
-        "pop_score=0.98",
-        "m2m_score=0.16",
-        "credit_score=0.71",
-        "liquidity_score=0.48",
-        "early_red_score=0.08",
-        "penalty=0.45"
-      ],
-      "flags": [
-        "EARLY_RED_VULNERABLE"
-      ],
-      "metrics": {
-        "buffer_dollars": 38.61855861118862,
-        "short_delta": -0.19647053358710886,
-        "credit_to_width_ratio": 0.21250000000000008
-      },
-      "mode": "income",
-      "score_card": {
-        "POP Fit": 98,
-        "M2M Distance": 16,
-        "Credit Quality": 71,
-        "Liquidity": 48,
-        "Resilience": 8,
-        "Overall": 36
-      }
-    },
-    {
-      "symbol": "AMD",
-      "strategy": "BULL_PUT",
-      "expiration": "2027-01-15",
-      "underlying_price": 466.010009765625,
-      "legs": [
-        {
-          "action": "SELL",
-          "right": "P",
-          "strike": 420.0,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "mid": 8.05,
-          "bid": 7.8,
-          "ask": 8.3,
-          "delta": -0.19647053358710886,
-          "iv": 0.6630893066406252,
-          "contract_symbol": "AMD270115P00420000"
-        },
-        {
-          "action": "BUY",
-          "right": "P",
-          "strike": 410.0,
-          "expiration": "2027-01-15",
-          "quantity": 1,
-          "mid": 5.925,
-          "bid": 5.8,
-          "ask": 6.05,
-          "delta": -0.15190436473879165,
-          "iv": 0.6669955175781253,
-          "contract_symbol": "AMD270115P00410000"
-        }
-      ],
-      "credit": 2.125000000000001,
-      "width": 10.0,
-      "max_loss": 7.874999999999999,
-      "credit_to_width_ratio": 0.21250000000000008,
-      "pop": 0.8035294664128911,
-      "m2m_flip_price": 445.43693975172937,
-      "m2m_flip_distance_pct": 0.04414727062245433,
-      "expiration_breakeven_price": 417.875,
-      "expiration_breakeven_distance_pct": 0.10329179364587901,
-      "expected_move": 58.248476149415566,
-      "atr": 25.74570574079241,
-      "early_red_pl_score": 0.08333333333333333,
-      "exit_50pct_target_credit": 1.0625000000000004,
-      "exit_25pct_target_credit": 1.5937500000000007,
-      "est_days_to_50pct": 7,
-      "est_days_to_25pct": 3,
-      "rank_score": 1.958925752377201,
-      "rank_reasons": [
-        "pop_score=0.98",
-        "m2m_score=0.16",
-        "credit_score=0.71",
-        "liquidity_score=0.48",
-        "early_red_score=0.08",
-        "penalty=0.45"
-      ],
-      "flags": [
-        "EARLY_RED_VULNERABLE"
-      ],
-      "metrics": {
-        "buffer_dollars": 38.61855861118862,
-        "short_delta": -0.19647053358710886,
-        "credit_to_width_ratio": 0.21250000000000008
-      },
-      "mode": "income",
-      "score_card": {
-        "POP Fit": 98,
-        "M2M Distance": 16,
-        "Credit Quality": 71,
-        "Liquidity": 48,
-        "Resilience": 8,
-        "Overall": 36
+        "Overall": 35
       }
     },
     {
       "symbol": "ORCL",
       "strategy": "BEAR_CALL",
       "expiration": "2027-01-15",
-      "underlying_price": 110.87999725341797,
+      "underlying_price": 111.04000091552734,
       "legs": [
         {
           "action": "SELL",
@@ -824,11 +388,11 @@
           "strike": 120.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 1.435,
-          "bid": 1.41,
-          "ask": 1.46,
-          "delta": 0.23080525188455797,
-          "iv": 0.4848684326171875,
+          "mid": 1.595,
+          "bid": 1.55,
+          "ask": 1.64,
+          "delta": 0.24518957073771164,
+          "iv": 0.5043994873046875,
           "contract_symbol": "ORCL270115C00120000"
         },
         {
@@ -837,37 +401,37 @@
           "strike": 121.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 1.2349999999999999,
-          "bid": 1.18,
-          "ask": 1.29,
-          "delta": 0.20763670868099815,
-          "iv": 0.4880422290039063,
+          "mid": 1.3599999999999999,
+          "bid": 1.28,
+          "ask": 1.44,
+          "delta": 0.22064359869698602,
+          "iv": 0.5048877636718749,
           "contract_symbol": "ORCL270115C00121000"
         }
       ],
-      "credit": 0.20000000000000018,
+      "credit": 0.2350000000000001,
       "width": 1.0,
-      "max_loss": 0.7999999999999998,
-      "credit_to_width_ratio": 0.20000000000000018,
-      "pop": 0.769194748115442,
-      "m2m_flip_price": 114.96374741569161,
-      "m2m_flip_distance_pct": 0.0368303595186801,
-      "expiration_breakeven_price": 120.2,
-      "expiration_breakeven_distance_pct": 0.08405486090769845,
-      "expected_move": 11.960605001494777,
+      "max_loss": 0.7649999999999999,
+      "credit_to_width_ratio": 0.2350000000000001,
+      "pop": 0.7548104292622884,
+      "m2m_flip_price": 115.52256921539083,
+      "m2m_flip_distance_pct": 0.04036895049445794,
+      "expiration_breakeven_price": 120.235,
+      "expiration_breakeven_distance_pct": 0.08280798819037895,
+      "expected_move": 11.942143229066652,
       "atr": 5.4892153058733255,
-      "early_red_pl_score": 0.11666666666666667,
-      "exit_50pct_target_credit": 0.10000000000000009,
-      "exit_25pct_target_credit": 0.15000000000000013,
+      "early_red_pl_score": 0.16666666666666666,
+      "exit_50pct_target_credit": 0.11750000000000005,
+      "exit_25pct_target_credit": 0.17625000000000007,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.7346145552441834,
+      "rank_score": 1.6613299846335405,
       "rank_reasons": [
-        "pop_score=0.85",
-        "m2m_score=0.15",
-        "credit_score=0.67",
-        "liquidity_score=0.38",
-        "early_red_score=0.12",
+        "pop_score=0.77",
+        "m2m_score=0.17",
+        "credit_score=0.78",
+        "liquidity_score=0.13",
+        "early_red_score=0.17",
         "penalty=0.45"
       ],
       "flags": [
@@ -875,75 +439,227 @@
       ],
       "metrics": {
         "buffer_dollars": 8.233822958809988,
-        "short_delta": 0.23080525188455797,
-        "credit_to_width_ratio": 0.20000000000000018
+        "short_delta": 0.24518957073771164,
+        "credit_to_width_ratio": 0.2350000000000001
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 85,
+        "POP Fit": 77,
+        "M2M Distance": 17,
+        "Credit Quality": 78,
+        "Liquidity": 13,
+        "Resilience": 17,
+        "Overall": 30
+      }
+    },
+    {
+      "symbol": "AMD",
+      "strategy": "BULL_PUT",
+      "expiration": "2027-01-15",
+      "underlying_price": 466.3699951171875,
+      "legs": [
+        {
+          "action": "SELL",
+          "right": "P",
+          "strike": 420.0,
+          "expiration": "2027-01-15",
+          "quantity": 1,
+          "mid": 7.550000000000001,
+          "bid": 6.8,
+          "ask": 8.3,
+          "delta": -0.19000686631723152,
+          "iv": 0.6472203247070312,
+          "contract_symbol": "AMD270115P00420000"
+        },
+        {
+          "action": "BUY",
+          "right": "P",
+          "strike": 410.0,
+          "expiration": "2027-01-15",
+          "quantity": 1,
+          "mid": 5.725,
+          "bid": 5.0,
+          "ask": 6.45,
+          "delta": -0.14855456743645612,
+          "iv": 0.6606479248046876,
+          "contract_symbol": "AMD270115P00410000"
+        }
+      ],
+      "credit": 1.825000000000001,
+      "width": 10.0,
+      "max_loss": 8.174999999999999,
+      "credit_to_width_ratio": 0.1825000000000001,
+      "pop": 0.8099931336827685,
+      "m2m_flip_price": 447.32688695937395,
+      "m2m_flip_distance_pct": 0.04083261864440588,
+      "expiration_breakeven_price": 418.175,
+      "expiration_breakeven_distance_pct": 0.10334068576833991,
+      "expected_move": 56.97205180005144,
+      "atr": 25.74570574079241,
+      "early_red_pl_score": 0.06666666666666667,
+      "exit_50pct_target_credit": 0.9125000000000005,
+      "exit_25pct_target_credit": 1.3687500000000008,
+      "est_days_to_50pct": 7,
+      "est_days_to_25pct": 3,
+      "rank_score": 1.4112033367520251,
+      "rank_reasons": [
+        "pop_score=0.95",
+        "m2m_score=0.15",
+        "credit_score=0.61",
+        "liquidity_score=0.00",
+        "early_red_score=0.07",
+        "penalty=0.45"
+      ],
+      "flags": [
+        "EARLY_RED_VULNERABLE"
+      ],
+      "metrics": {
+        "buffer_dollars": 38.61855861118862,
+        "short_delta": -0.19000686631723152,
+        "credit_to_width_ratio": 0.1825000000000001
+      },
+      "mode": "income",
+      "score_card": {
+        "POP Fit": 95,
         "M2M Distance": 15,
-        "Credit Quality": 67,
-        "Liquidity": 38,
-        "Resilience": 12,
-        "Overall": 32
+        "Credit Quality": 61,
+        "Liquidity": 0,
+        "Resilience": 7,
+        "Overall": 26
+      }
+    },
+    {
+      "symbol": "AMD",
+      "strategy": "BULL_PUT",
+      "expiration": "2027-01-15",
+      "underlying_price": 466.3699951171875,
+      "legs": [
+        {
+          "action": "SELL",
+          "right": "P",
+          "strike": 420.0,
+          "expiration": "2027-01-15",
+          "quantity": 1,
+          "mid": 7.550000000000001,
+          "bid": 6.8,
+          "ask": 8.3,
+          "delta": -0.19000686631723152,
+          "iv": 0.6472203247070312,
+          "contract_symbol": "AMD270115P00420000"
+        },
+        {
+          "action": "BUY",
+          "right": "P",
+          "strike": 410.0,
+          "expiration": "2027-01-15",
+          "quantity": 1,
+          "mid": 5.725,
+          "bid": 5.0,
+          "ask": 6.45,
+          "delta": -0.14855456743645612,
+          "iv": 0.6606479248046876,
+          "contract_symbol": "AMD270115P00410000"
+        }
+      ],
+      "credit": 1.825000000000001,
+      "width": 10.0,
+      "max_loss": 8.174999999999999,
+      "credit_to_width_ratio": 0.1825000000000001,
+      "pop": 0.8099931336827685,
+      "m2m_flip_price": 447.32688695937395,
+      "m2m_flip_distance_pct": 0.04083261864440588,
+      "expiration_breakeven_price": 418.175,
+      "expiration_breakeven_distance_pct": 0.10334068576833991,
+      "expected_move": 56.97205180005144,
+      "atr": 25.74570574079241,
+      "early_red_pl_score": 0.06666666666666667,
+      "exit_50pct_target_credit": 0.9125000000000005,
+      "exit_25pct_target_credit": 1.3687500000000008,
+      "est_days_to_50pct": 7,
+      "est_days_to_25pct": 3,
+      "rank_score": 1.4112033367520251,
+      "rank_reasons": [
+        "pop_score=0.95",
+        "m2m_score=0.15",
+        "credit_score=0.61",
+        "liquidity_score=0.00",
+        "early_red_score=0.07",
+        "penalty=0.45"
+      ],
+      "flags": [
+        "EARLY_RED_VULNERABLE"
+      ],
+      "metrics": {
+        "buffer_dollars": 38.61855861118862,
+        "short_delta": -0.19000686631723152,
+        "credit_to_width_ratio": 0.1825000000000001
+      },
+      "mode": "income",
+      "score_card": {
+        "POP Fit": 95,
+        "M2M Distance": 15,
+        "Credit Quality": 61,
+        "Liquidity": 0,
+        "Resilience": 7,
+        "Overall": 26
       }
     },
     {
       "symbol": "ORCL",
-      "strategy": "BULL_PUT",
+      "strategy": "BEAR_CALL",
       "expiration": "2027-01-15",
-      "underlying_price": 110.87999725341797,
+      "underlying_price": 111.04000091552734,
       "legs": [
         {
           "action": "SELL",
-          "right": "P",
-          "strike": 100.0,
+          "right": "C",
+          "strike": 120.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 1.44,
-          "bid": 1.39,
-          "ask": 1.49,
-          "delta": -0.17247438429714868,
-          "iv": 0.585941640625,
-          "contract_symbol": "ORCL270115P00100000"
+          "mid": 1.595,
+          "bid": 1.55,
+          "ask": 1.64,
+          "delta": 0.24518957073771164,
+          "iv": 0.5043994873046875,
+          "contract_symbol": "ORCL270115C00120000"
         },
         {
           "action": "BUY",
-          "right": "P",
-          "strike": 97.5,
+          "right": "C",
+          "strike": 122.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 1.005,
-          "bid": 0.98,
-          "ask": 1.03,
-          "delta": -0.12615412469573517,
-          "iv": 0.5932657861328126,
-          "contract_symbol": "ORCL270115P00097500"
+          "mid": 1.185,
+          "bid": 1.11,
+          "ask": 1.26,
+          "delta": 0.19779742378285842,
+          "iv": 0.5053760400390624,
+          "contract_symbol": "ORCL270115C00122000"
         }
       ],
-      "credit": 0.43500000000000005,
-      "width": 2.5,
-      "max_loss": 2.065,
-      "credit_to_width_ratio": 0.17400000000000002,
-      "pop": 0.8275256157028513,
-      "m2m_flip_price": 106.44702382059768,
-      "m2m_flip_distance_pct": 0.039979920117500185,
-      "expiration_breakeven_price": 99.565,
-      "expiration_breakeven_distance_pct": 0.10204723605428459,
-      "expected_move": 11.960605001494777,
+      "credit": 0.4099999999999999,
+      "width": 2.0,
+      "max_loss": 1.59,
+      "credit_to_width_ratio": 0.20499999999999996,
+      "pop": 0.7548104292622884,
+      "m2m_flip_price": 114.90595301263966,
+      "m2m_flip_distance_pct": 0.03481585073160527,
+      "expiration_breakeven_price": 120.41,
+      "expiration_breakeven_distance_pct": 0.08438399682291783,
+      "expected_move": 11.942143229066652,
       "atr": 5.4892153058733255,
-      "early_red_pl_score": 0.11666666666666667,
-      "exit_50pct_target_credit": 0.21750000000000003,
-      "exit_25pct_target_credit": 0.32625000000000004,
+      "early_red_pl_score": 0.06666666666666667,
+      "exit_50pct_target_credit": 0.20499999999999996,
+      "exit_25pct_target_credit": 0.30749999999999994,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.7026766379474576,
+      "rank_score": 1.371166686123377,
       "rank_reasons": [
-        "pop_score=0.86",
-        "m2m_score=0.16",
-        "credit_score=0.58",
-        "liquidity_score=0.40",
-        "early_red_score=0.12",
+        "pop_score=0.77",
+        "m2m_score=0.14",
+        "credit_score=0.68",
+        "liquidity_score=0.08",
+        "early_red_score=0.07",
         "penalty=0.45"
       ],
       "flags": [
@@ -951,75 +667,152 @@
       ],
       "metrics": {
         "buffer_dollars": 8.233822958809988,
-        "short_delta": -0.17247438429714868,
-        "credit_to_width_ratio": 0.17400000000000002
+        "short_delta": 0.24518957073771164,
+        "credit_to_width_ratio": 0.20499999999999996
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 86,
-        "M2M Distance": 16,
-        "Credit Quality": 58,
-        "Liquidity": 40,
+        "POP Fit": 77,
+        "M2M Distance": 14,
+        "Credit Quality": 68,
+        "Liquidity": 8,
+        "Resilience": 7,
+        "Overall": 25
+      }
+    },
+    {
+      "symbol": "GLD",
+      "strategy": "BULL_PUT",
+      "expiration": "2027-01-15",
+      "underlying_price": 326.8800048828125,
+      "legs": [
+        {
+          "action": "SELL",
+          "right": "P",
+          "strike": 319.0,
+          "expiration": "2027-01-15",
+          "quantity": 1,
+          "mid": 3.45,
+          "bid": 3.35,
+          "ask": 3.55,
+          "delta": -0.2942431277787658,
+          "iv": 0.2511671563720703,
+          "contract_symbol": "GLD270115P00319000"
+        },
+        {
+          "action": "BUY",
+          "right": "P",
+          "strike": 318.0,
+          "expiration": "2027-01-15",
+          "quantity": 1,
+          "mid": 3.175,
+          "bid": 3.05,
+          "ask": 3.3,
+          "delta": -0.27551904137502037,
+          "iv": 0.2541578491210938,
+          "contract_symbol": "GLD270115P00318000"
+        }
+      ],
+      "credit": 0.27500000000000036,
+      "width": 1.0,
+      "max_loss": 0.7249999999999996,
+      "credit_to_width_ratio": 0.27500000000000036,
+      "pop": 0.7057568722212342,
+      "m2m_flip_price": 321.59829940646887,
+      "m2m_flip_distance_pct": 0.016157933790527015,
+      "expiration_breakeven_price": 318.725,
+      "expiration_breakeven_distance_pct": 0.024948007712298194,
+      "expected_move": 17.71146417266919,
+      "atr": 5.129294259207589,
+      "early_red_pl_score": 0.11666666666666667,
+      "exit_50pct_target_credit": 0.13750000000000018,
+      "exit_25pct_target_credit": 0.20625000000000027,
+      "est_days_to_50pct": 7,
+      "est_days_to_25pct": 3,
+      "rank_score": 1.3374118677523146,
+      "rank_reasons": [
+        "pop_score=0.53",
+        "m2m_score=0.13",
+        "credit_score=0.92",
+        "liquidity_score=0.32",
+        "early_red_score=0.12",
+        "penalty=0.70"
+      ],
+      "flags": [
+        "M2M_WARN",
+        "EARLY_RED_VULNERABLE"
+      ],
+      "metrics": {
+        "buffer_dollars": 7.693941388811384,
+        "short_delta": -0.2942431277787658,
+        "credit_to_width_ratio": 0.27500000000000036
+      },
+      "mode": "income",
+      "score_card": {
+        "POP Fit": 53,
+        "M2M Distance": 13,
+        "Credit Quality": 92,
+        "Liquidity": 32,
         "Resilience": 12,
-        "Overall": 31
+        "Overall": 24
       }
     },
     {
-      "symbol": "TSLA",
+      "symbol": "GOOGL",
       "strategy": "BULL_PUT",
       "expiration": "2027-01-15",
-      "underlying_price": 391.010009765625,
+      "underlying_price": 281.25,
       "legs": [
         {
           "action": "SELL",
           "right": "P",
-          "strike": 370.0,
+          "strike": 270.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 6.5,
-          "bid": 6.4,
-          "ask": 6.6,
-          "delta": -0.2572624608104427,
-          "iv": 0.46570358520507815,
-          "contract_symbol": "TSLA270115P00370000"
+          "mid": 3.375,
+          "bid": 3.2,
+          "ask": 3.55,
+          "delta": -0.2594212356845491,
+          "iv": 0.34497725341796875,
+          "contract_symbol": "GOOGL270115P00270000"
         },
         {
           "action": "BUY",
           "right": "P",
-          "strike": 367.5,
+          "strike": 267.5,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 5.875,
-          "bid": 5.75,
-          "ask": 6.0,
-          "delta": -0.23665703206748523,
-          "iv": 0.47058634887695316,
-          "contract_symbol": "TSLA270115P00367500"
+          "mid": 2.735,
+          "bid": 2.57,
+          "ask": 2.9,
+          "delta": -0.2196372056183553,
+          "iv": 0.34729656616210935,
+          "contract_symbol": "GOOGL270115P00267500"
         }
       ],
-      "credit": 0.625,
+      "credit": 0.6400000000000001,
       "width": 2.5,
-      "max_loss": 1.875,
-      "credit_to_width_ratio": 0.25,
-      "pop": 0.7427375391895573,
-      "m2m_flip_price": 380.0204621255398,
-      "m2m_flip_distance_pct": 0.028105540435326596,
-      "expiration_breakeven_price": 369.375,
-      "expiration_breakeven_distance_pct": 0.0553310892951135,
-      "expected_move": 34.9333244329687,
-      "atr": 12.508573259626116,
-      "early_red_pl_score": 0.08333333333333333,
-      "exit_50pct_target_credit": 0.3125,
-      "exit_25pct_target_credit": 0.46875,
+      "max_loss": 1.8599999999999999,
+      "credit_to_width_ratio": 0.25600000000000006,
+      "pop": 0.7405787643154509,
+      "m2m_flip_price": 275.4924774169922,
+      "m2m_flip_distance_pct": 0.02047119140625,
+      "expiration_breakeven_price": 269.36,
+      "expiration_breakeven_distance_pct": 0.042275555555555504,
+      "expected_move": 19.581998208568564,
+      "atr": 7.366426740373884,
+      "early_red_pl_score": 0.05,
+      "exit_50pct_target_credit": 0.32000000000000006,
+      "exit_25pct_target_credit": 0.4800000000000001,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.6634555852852733,
+      "rank_score": 1.11224128726774,
       "rank_reasons": [
-        "pop_score=0.71",
-        "m2m_score=0.14",
-        "credit_score=0.83",
-        "liquidity_score=0.63",
-        "early_red_score=0.08",
+        "pop_score=0.70",
+        "m2m_score=0.13",
+        "credit_score=0.85",
+        "liquidity_score=0.00",
+        "early_red_score=0.05",
         "penalty=0.70"
       ],
       "flags": [
@@ -1027,76 +820,76 @@
         "EARLY_RED_VULNERABLE"
       ],
       "metrics": {
-        "buffer_dollars": 18.762859889439174,
-        "short_delta": -0.2572624608104427,
-        "credit_to_width_ratio": 0.25
+        "buffer_dollars": 11.049640110560826,
+        "short_delta": -0.2594212356845491,
+        "credit_to_width_ratio": 0.25600000000000006
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 71,
-        "M2M Distance": 14,
-        "Credit Quality": 83,
-        "Liquidity": 63,
-        "Resilience": 8,
-        "Overall": 30
+        "POP Fit": 70,
+        "M2M Distance": 13,
+        "Credit Quality": 85,
+        "Liquidity": 0,
+        "Resilience": 5,
+        "Overall": 20
       }
     },
     {
-      "symbol": "TSLA",
+      "symbol": "GOOGL",
       "strategy": "BULL_PUT",
       "expiration": "2027-01-15",
-      "underlying_price": 391.010009765625,
+      "underlying_price": 281.25,
       "legs": [
         {
           "action": "SELL",
           "right": "P",
-          "strike": 370.0,
+          "strike": 270.0,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 6.5,
-          "bid": 6.4,
-          "ask": 6.6,
-          "delta": -0.2572624608104427,
-          "iv": 0.46570358520507815,
-          "contract_symbol": "TSLA270115P00370000"
+          "mid": 3.375,
+          "bid": 3.2,
+          "ask": 3.55,
+          "delta": -0.2594212356845491,
+          "iv": 0.34497725341796875,
+          "contract_symbol": "GOOGL270115P00270000"
         },
         {
           "action": "BUY",
           "right": "P",
-          "strike": 367.5,
+          "strike": 267.5,
           "expiration": "2027-01-15",
           "quantity": 1,
-          "mid": 5.875,
-          "bid": 5.75,
-          "ask": 6.0,
-          "delta": -0.23665703206748523,
-          "iv": 0.47058634887695316,
-          "contract_symbol": "TSLA270115P00367500"
+          "mid": 2.735,
+          "bid": 2.57,
+          "ask": 2.9,
+          "delta": -0.2196372056183553,
+          "iv": 0.34729656616210935,
+          "contract_symbol": "GOOGL270115P00267500"
         }
       ],
-      "credit": 0.625,
+      "credit": 0.6400000000000001,
       "width": 2.5,
-      "max_loss": 1.875,
-      "credit_to_width_ratio": 0.25,
-      "pop": 0.7427375391895573,
-      "m2m_flip_price": 380.0204621255398,
-      "m2m_flip_distance_pct": 0.028105540435326596,
-      "expiration_breakeven_price": 369.375,
-      "expiration_breakeven_distance_pct": 0.0553310892951135,
-      "expected_move": 34.9333244329687,
-      "atr": 12.508573259626116,
-      "early_red_pl_score": 0.08333333333333333,
-      "exit_50pct_target_credit": 0.3125,
-      "exit_25pct_target_credit": 0.46875,
+      "max_loss": 1.8599999999999999,
+      "credit_to_width_ratio": 0.25600000000000006,
+      "pop": 0.7405787643154509,
+      "m2m_flip_price": 275.4924774169922,
+      "m2m_flip_distance_pct": 0.02047119140625,
+      "expiration_breakeven_price": 269.36,
+      "expiration_breakeven_distance_pct": 0.042275555555555504,
+      "expected_move": 19.581998208568564,
+      "atr": 7.366426740373884,
+      "early_red_pl_score": 0.05,
+      "exit_50pct_target_credit": 0.32000000000000006,
+      "exit_25pct_target_credit": 0.4800000000000001,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.6634555852852733,
+      "rank_score": 1.11224128726774,
       "rank_reasons": [
-        "pop_score=0.71",
-        "m2m_score=0.14",
-        "credit_score=0.83",
-        "liquidity_score=0.63",
-        "early_red_score=0.08",
+        "pop_score=0.70",
+        "m2m_score=0.13",
+        "credit_score=0.85",
+        "liquidity_score=0.00",
+        "early_red_score=0.05",
         "penalty=0.70"
       ],
       "flags": [
@@ -1104,84 +897,99 @@
         "EARLY_RED_VULNERABLE"
       ],
       "metrics": {
-        "buffer_dollars": 18.762859889439174,
-        "short_delta": -0.2572624608104427,
-        "credit_to_width_ratio": 0.25
+        "buffer_dollars": 11.049640110560826,
+        "short_delta": -0.2594212356845491,
+        "credit_to_width_ratio": 0.25600000000000006
+      },
+      "mode": "income",
+      "score_card": {
+        "POP Fit": 70,
+        "M2M Distance": 13,
+        "Credit Quality": 85,
+        "Liquidity": 0,
+        "Resilience": 5,
+        "Overall": 20
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "strategy": "BULL_PUT",
+      "expiration": "2027-01-15",
+      "underlying_price": 457.30999755859375,
+      "legs": [
+        {
+          "action": "SELL",
+          "right": "P",
+          "strike": 440.0,
+          "expiration": "2027-01-15",
+          "quantity": 1,
+          "mid": 5.1,
+          "bid": 4.8,
+          "ask": 5.4,
+          "delta": -0.25843351187292285,
+          "iv": 0.32416447326660147,
+          "contract_symbol": "MSFT270115P00440000"
+        },
+        {
+          "action": "BUY",
+          "right": "P",
+          "strike": 437.5,
+          "expiration": "2027-01-15",
+          "quantity": 1,
+          "mid": 4.550000000000001,
+          "bid": 4.2,
+          "ask": 4.9,
+          "delta": -0.235391573308656,
+          "iv": 0.3309393078613281,
+          "contract_symbol": "MSFT270115P00437500"
+        }
+      ],
+      "credit": 0.5499999999999989,
+      "width": 2.5,
+      "max_loss": 1.950000000000001,
+      "credit_to_width_ratio": 0.21999999999999958,
+      "pop": 0.7415664881270772,
+      "m2m_flip_price": 448.250097444281,
+      "m2m_flip_distance_pct": 0.019811288103649977,
+      "expiration_breakeven_price": 439.45,
+      "expiration_breakeven_distance_pct": 0.03905446557901987,
+      "expected_move": 30.052133532423714,
+      "atr": 10.227135794503349,
+      "early_red_pl_score": 0.1,
+      "exit_50pct_target_credit": 0.27499999999999947,
+      "exit_25pct_target_credit": 0.4124999999999992,
+      "est_days_to_50pct": 7,
+      "est_days_to_25pct": 3,
+      "rank_score": 1.0621476244927501,
+      "rank_reasons": [
+        "pop_score=0.71",
+        "m2m_score=0.13",
+        "credit_score=0.73",
+        "liquidity_score=0.00",
+        "early_red_score=0.10",
+        "penalty=0.70"
+      ],
+      "flags": [
+        "M2M_WARN",
+        "EARLY_RED_VULNERABLE"
+      ],
+      "metrics": {
+        "buffer_dollars": 15.340703691755024,
+        "short_delta": -0.25843351187292285,
+        "credit_to_width_ratio": 0.21999999999999958
       },
       "mode": "income",
       "score_card": {
         "POP Fit": 71,
-        "M2M Distance": 14,
-        "Credit Quality": 83,
-        "Liquidity": 63,
-        "Resilience": 8,
-        "Overall": 30
+        "M2M Distance": 13,
+        "Credit Quality": 73,
+        "Liquidity": 0,
+        "Resilience": 10,
+        "Overall": 19
       }
     }
   ],
   "validations": [
-    {
-      "symbol": "SMH",
-      "strategy": "BEAR_CALL",
-      "expiration": "2027-01-15",
-      "valid": true,
-      "reasons": [
-        "all checks passed"
-      ],
-      "fresh_credit": 0.7250000000000005,
-      "credit_drift_pct": 0.0,
-      "regime": {
-        "regime": "BENIGN_CHOP",
-        "deploy": true,
-        "size_mult": 1.0,
-        "reasons": [
-          "SPX below slow SMA, no compression \u2014 benign chop"
-        ],
-        "metrics": {
-          "vix": 18.149999618530273,
-          "vix_spike_1d_pct": 0.07907252959792364,
-          "breakout_state": "none",
-          "bb_width": 0.08956210211707794,
-          "bb_width_avg": 0.08459298707172866,
-          "trend_state": "chop"
-        },
-        "timestamp": "2026-12-31T20:24:19.840743"
-      },
-      "flags": [
-        "wide spread on C 462.5: 17.7%"
-      ]
-    },
-    {
-      "symbol": "SMH",
-      "strategy": "BEAR_CALL",
-      "expiration": "2027-01-15",
-      "valid": true,
-      "reasons": [
-        "all checks passed"
-      ],
-      "fresh_credit": 0.7250000000000005,
-      "credit_drift_pct": 0.0,
-      "regime": {
-        "regime": "BENIGN_CHOP",
-        "deploy": true,
-        "size_mult": 1.0,
-        "reasons": [
-          "SPX below slow SMA, no compression \u2014 benign chop"
-        ],
-        "metrics": {
-          "vix": 18.149999618530273,
-          "vix_spike_1d_pct": 0.07907252959792364,
-          "breakout_state": "none",
-          "bb_width": 0.08956210211707794,
-          "bb_width_avg": 0.08459298707172866,
-          "trend_state": "chop"
-        },
-        "timestamp": "2026-12-31T20:24:19.842007"
-      },
-      "flags": [
-        "wide spread on C 462.5: 17.7%"
-      ]
-    },
     {
       "symbol": "NVDA",
       "strategy": "BULL_PUT",
@@ -1200,14 +1008,14 @@
           "SPX below slow SMA, no compression \u2014 benign chop"
         ],
         "metrics": {
-          "vix": 18.149999618530273,
-          "vix_spike_1d_pct": 0.07907252959792364,
+          "vix": 17.690000534057617,
+          "vix_spike_1d_pct": 0.05172418876446897,
           "breakout_state": "none",
-          "bb_width": 0.08956210211707794,
-          "bb_width_avg": 0.08459298707172866,
+          "bb_width": 0.08956463166671298,
+          "bb_width_avg": 0.08459305031047025,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-31T20:24:19.843312"
+        "timestamp": "2026-12-31T23:12:24.269759"
       },
       "flags": []
     },
@@ -1229,14 +1037,74 @@
           "SPX below slow SMA, no compression \u2014 benign chop"
         ],
         "metrics": {
-          "vix": 18.149999618530273,
-          "vix_spike_1d_pct": 0.07907252959792364,
+          "vix": 17.690000534057617,
+          "vix_spike_1d_pct": 0.05172418876446897,
           "breakout_state": "none",
-          "bb_width": 0.08956210211707794,
-          "bb_width_avg": 0.08459298707172866,
+          "bb_width": 0.08956463166671298,
+          "bb_width_avg": 0.08459305031047025,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-31T20:24:19.844450"
+        "timestamp": "2026-12-31T23:12:24.270917"
+      },
+      "flags": []
+    },
+    {
+      "symbol": "ORCL",
+      "strategy": "BEAR_CALL",
+      "expiration": "2027-01-15",
+      "valid": true,
+      "reasons": [
+        "all checks passed"
+      ],
+      "fresh_credit": 0.2350000000000001,
+      "credit_drift_pct": 0.0,
+      "regime": {
+        "regime": "BENIGN_CHOP",
+        "deploy": true,
+        "size_mult": 1.0,
+        "reasons": [
+          "SPX below slow SMA, no compression \u2014 benign chop"
+        ],
+        "metrics": {
+          "vix": 17.690000534057617,
+          "vix_spike_1d_pct": 0.05172418876446897,
+          "breakout_state": "none",
+          "bb_width": 0.08956463166671298,
+          "bb_width_avg": 0.08459305031047025,
+          "trend_state": "chop"
+        },
+        "timestamp": "2026-12-31T23:12:24.272009"
+      },
+      "flags": [
+        "wide spread on C 121.0: 11.8%"
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "strategy": "BULL_PUT",
+      "expiration": "2027-01-15",
+      "valid": false,
+      "reasons": [
+        "resilience 0.07 at or below hard-reject floor 0.10"
+      ],
+      "fresh_credit": null,
+      "credit_drift_pct": null,
+      "regime": {
+        "regime": "BENIGN_CHOP",
+        "deploy": true,
+        "size_mult": 1.0,
+        "reasons": [
+          "SPX below slow SMA, no compression \u2014 benign chop"
+        ],
+        "metrics": {
+          "vix": 17.690000534057617,
+          "vix_spike_1d_pct": 0.05172418876446897,
+          "breakout_state": "none",
+          "bb_width": 0.08956463166671298,
+          "bb_width_avg": 0.08459305031047025,
+          "trend_state": "chop"
+        },
+        "timestamp": "2026-12-31T23:12:24.273194"
       },
       "flags": []
     },
@@ -1246,7 +1114,7 @@
       "expiration": "2027-01-15",
       "valid": false,
       "reasons": [
-        "resilience 0.08 at or below hard-reject floor 0.10"
+        "resilience 0.07 at or below hard-reject floor 0.10"
       ],
       "fresh_credit": null,
       "credit_drift_pct": null,
@@ -1258,14 +1126,14 @@
           "SPX below slow SMA, no compression \u2014 benign chop"
         ],
         "metrics": {
-          "vix": 18.149999618530273,
-          "vix_spike_1d_pct": 0.07907252959792364,
+          "vix": 17.690000534057617,
+          "vix_spike_1d_pct": 0.05172418876446897,
           "breakout_state": "none",
-          "bb_width": 0.08956210211707794,
-          "bb_width_avg": 0.08459298707172866,
+          "bb_width": 0.08956463166671298,
+          "bb_width_avg": 0.08459305031047025,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-31T20:24:19.845528"
+        "timestamp": "2026-12-31T23:12:24.274276"
       },
       "flags": []
     }
