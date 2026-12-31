@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T23:18:16.934189",
+  "generated_utc": "2026-12-31T00:33:05.994946",
   "regime": {
     "regime": "BENIGN_CHOP",
     "deploy": true,
@@ -15,14 +15,14 @@
       "bb_width_avg": 0.08340130735949464,
       "trend_state": "chop"
     },
-    "timestamp": "2026-12-30T23:17:55.566794"
+    "timestamp": "2026-12-31T00:32:52.186739"
   },
   "candidates": [
     {
       "symbol": "NVDA",
       "is_index_product": false,
       "underlying_price": 136.6699981689453,
-      "avg_iv": 0.5003712072753906,
+      "avg_iv": 0.512272943725586,
       "iv_rank": 0.7592592592592593,
       "atr": 6.4535626002720425,
       "atr_compression_ratio": 0.6697604718033698,
@@ -30,7 +30,7 @@
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.7327982465231575,
+      "quality_score": 0.7199809918844857,
       "reasons": [
         "passed all filters"
       ]
@@ -39,7 +39,7 @@
       "symbol": "UNH",
       "is_index_product": false,
       "underlying_price": 349.5,
-      "avg_iv": 0.4139462902832031,
+      "avg_iv": 0.4266719931030274,
       "iv_rank": 0.37037037037037035,
       "atr": 8.300713675362724,
       "atr_compression_ratio": 0.6653764967279514,
@@ -47,7 +47,7 @@
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.663351141358157,
+      "quality_score": 0.6770557443948909,
       "reasons": [
         "passed all filters"
       ]
@@ -56,7 +56,7 @@
       "symbol": "CAT",
       "is_index_product": false,
       "underlying_price": 574.1199951171875,
-      "avg_iv": 0.3845581564331054,
+      "avg_iv": 0.39639885833740235,
       "iv_rank": 0.4537037037037037,
       "atr": 16.365709577287948,
       "atr_compression_ratio": 0.6171255846860176,
@@ -64,24 +64,7 @@
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.6354758188555081,
-      "reasons": [
-        "passed all filters"
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "is_index_product": false,
-      "underlying_price": 473.04998779296875,
-      "avg_iv": 0.5944864770507813,
-      "iv_rank": 0.5370370370370371,
-      "atr": 27.726427350725448,
-      "atr_compression_ratio": 0.7290000005765721,
-      "bb_width_compression_ratio": 0.8275123041842617,
-      "expirations_in_window": [
-        "2027-01-15"
-      ],
-      "quality_score": 0.5684009653252046,
+      "quality_score": 0.6482273439832125,
       "reasons": [
         "passed all filters"
       ]
@@ -90,7 +73,7 @@
       "symbol": "TSLA",
       "is_index_product": false,
       "underlying_price": 387.5400085449219,
-      "avg_iv": 0.4072630075073242,
+      "avg_iv": 0.4198056066894531,
       "iv_rank": 0.42592592592592593,
       "atr": 13.125717163085938,
       "atr_compression_ratio": 0.7468098349026916,
@@ -98,7 +81,24 @@
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.56446099170616,
+      "quality_score": 0.5779684062099912,
+      "reasons": [
+        "passed all filters"
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "is_index_product": false,
+      "underlying_price": 473.04998779296875,
+      "avg_iv": 0.6127968408203126,
+      "iv_rank": 0.5370370370370371,
+      "atr": 27.726427350725448,
+      "atr_compression_ratio": 0.7290000005765721,
+      "bb_width_compression_ratio": 0.8275123041842617,
+      "expirations_in_window": [
+        "2027-01-15"
+      ],
+      "quality_score": 0.5486821120349401,
       "reasons": [
         "passed all filters"
       ]
@@ -107,7 +107,7 @@
       "symbol": "MSFT",
       "is_index_product": false,
       "underlying_price": 462.1700134277344,
-      "avg_iv": 0.31592480957031244,
+      "avg_iv": 0.325629302368164,
       "iv_rank": 0.6111111111111112,
       "atr": 11.162754603794642,
       "atr_compression_ratio": 0.7417359766354853,
@@ -115,7 +115,7 @@
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.5137927536398655,
+      "quality_score": 0.5242437458837056,
       "reasons": [
         "passed all filters"
       ]
@@ -124,7 +124,7 @@
       "symbol": "JPM",
       "is_index_product": false,
       "underlying_price": 308.2200012207031,
-      "avg_iv": 0.29962858581542967,
+      "avg_iv": 0.3088753195190429,
       "iv_rank": 0.6203703703703703,
       "atr": 5.3528594970703125,
       "atr_compression_ratio": 0.7363896671476183,
@@ -132,7 +132,7 @@
       "expirations_in_window": [
         "2027-01-15"
       ],
-      "quality_score": 0.48443505440373147,
+      "quality_score": 0.49439307531531496,
       "reasons": [
         "passed all filters"
       ]
@@ -154,8 +154,8 @@
           "mid": 5.1,
           "bid": 4.9,
           "ask": 5.3,
-          "delta": 0.295197188397582,
-          "iv": 0.3007882421875,
+          "delta": 0.2941281295549657,
+          "iv": 0.3100654931640625,
           "contract_symbol": "MSFT270115C00480000"
         },
         {
@@ -167,8 +167,8 @@
           "mid": 4.45,
           "bid": 3.9,
           "ask": 5.0,
-          "delta": 0.2749472695821674,
-          "iv": 0.31116411499023433,
+          "delta": 0.2738864434120508,
+          "iv": 0.320746538696289,
           "contract_symbol": "MSFT270115C00482500"
         }
       ],
@@ -176,21 +176,21 @@
       "width": 2.5,
       "max_loss": 1.8500000000000005,
       "credit_to_width_ratio": 0.2599999999999998,
-      "pop": 0.704802811602418,
-      "m2m_flip_price": 478.90598698239774,
-      "m2m_flip_distance_pct": 0.03621172527083526,
+      "pop": 0.7058718704450343,
+      "m2m_flip_price": 478.8155009946786,
+      "m2m_flip_distance_pct": 0.036015940202375175,
       "expiration_breakeven_price": 480.65,
       "expiration_breakeven_distance_pct": 0.039985256583841874,
-      "expected_move": 30.57025459231191,
+      "expected_move": 30.50875182900498,
       "atr": 11.162754603794642,
       "early_red_pl_score": 0.95,
       "exit_50pct_target_credit": 0.32499999999999973,
       "exit_25pct_target_credit": 0.4874999999999996,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 2.7456536649405896,
+      "rank_score": 2.7497574417141277,
       "rank_reasons": [
-        "pop_score=0.52",
+        "pop_score=0.53",
         "m2m_score=0.24",
         "credit_score=0.87",
         "liquidity_score=0.00",
@@ -200,12 +200,12 @@
       "flags": [],
       "metrics": {
         "buffer_dollars": 16.744131905691965,
-        "short_delta": 0.295197188397582,
+        "short_delta": 0.2941281295549657,
         "credit_to_width_ratio": 0.2599999999999998
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 52,
+        "POP Fit": 53,
         "M2M Distance": 24,
         "Credit Quality": 87,
         "Liquidity": 0,
@@ -228,8 +228,8 @@
           "mid": 5.1,
           "bid": 4.9,
           "ask": 5.3,
-          "delta": 0.295197188397582,
-          "iv": 0.3007882421875,
+          "delta": 0.2941281295549657,
+          "iv": 0.3100654931640625,
           "contract_symbol": "MSFT270115C00480000"
         },
         {
@@ -241,8 +241,8 @@
           "mid": 4.45,
           "bid": 3.9,
           "ask": 5.0,
-          "delta": 0.2749472695821674,
-          "iv": 0.31116411499023433,
+          "delta": 0.2738864434120508,
+          "iv": 0.320746538696289,
           "contract_symbol": "MSFT270115C00482500"
         }
       ],
@@ -250,21 +250,21 @@
       "width": 2.5,
       "max_loss": 1.8500000000000005,
       "credit_to_width_ratio": 0.2599999999999998,
-      "pop": 0.704802811602418,
-      "m2m_flip_price": 478.90598698239774,
-      "m2m_flip_distance_pct": 0.03621172527083526,
+      "pop": 0.7058718704450343,
+      "m2m_flip_price": 478.8155009946786,
+      "m2m_flip_distance_pct": 0.036015940202375175,
       "expiration_breakeven_price": 480.65,
       "expiration_breakeven_distance_pct": 0.039985256583841874,
-      "expected_move": 30.57025459231191,
+      "expected_move": 30.50875182900498,
       "atr": 11.162754603794642,
       "early_red_pl_score": 0.95,
       "exit_50pct_target_credit": 0.32499999999999973,
       "exit_25pct_target_credit": 0.4874999999999996,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 2.7456536649405896,
+      "rank_score": 2.7497574417141277,
       "rank_reasons": [
-        "pop_score=0.52",
+        "pop_score=0.53",
         "m2m_score=0.24",
         "credit_score=0.87",
         "liquidity_score=0.00",
@@ -274,12 +274,12 @@
       "flags": [],
       "metrics": {
         "buffer_dollars": 16.744131905691965,
-        "short_delta": 0.295197188397582,
+        "short_delta": 0.2941281295549657,
         "credit_to_width_ratio": 0.2599999999999998
       },
       "mode": "income",
       "score_card": {
-        "POP Fit": 52,
+        "POP Fit": 53,
         "M2M Distance": 24,
         "Credit Quality": 87,
         "Liquidity": 0,
@@ -302,8 +302,8 @@
           "mid": 1.9949999999999999,
           "bid": 1.98,
           "ask": 2.01,
-          "delta": -0.20539509520579224,
-          "iv": 0.51758294921875,
+          "delta": -0.20529838310849358,
+          "iv": 0.5334519311523438,
           "contract_symbol": "NVDA270115P00126000"
         },
         {
@@ -315,8 +315,8 @@
           "mid": 1.79,
           "bid": 1.78,
           "ask": 1.8,
-          "delta": -0.18679428003287413,
-          "iv": 0.5217332983398437,
+          "delta": -0.18670918800558312,
+          "iv": 0.5378464184570313,
           "contract_symbol": "NVDA270115P00125000"
         }
       ],
@@ -324,25 +324,25 @@
       "width": 1.0,
       "max_loss": 0.7950000000000002,
       "credit_to_width_ratio": 0.20499999999999985,
-      "pop": 0.7946049047942078,
-      "m2m_flip_price": 132.37587901297957,
-      "m2m_flip_distance_pct": 0.031419618156850695,
+      "pop": 0.7947016168915064,
+      "m2m_flip_price": 132.24548167735338,
+      "m2m_flip_distance_pct": 0.03237372174485977,
       "expiration_breakeven_price": 125.795,
       "expiration_breakeven_distance_pct": 0.07957121763843245,
-      "expected_move": 14.317891233313835,
+      "expected_move": 14.192986988566274,
       "atr": 6.4535626002720425,
-      "early_red_pl_score": 0.03333333333333333,
+      "early_red_pl_score": 0.05,
       "exit_50pct_target_credit": 0.10249999999999992,
       "exit_25pct_target_credit": 0.1537499999999999,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 2.141456624852987,
+      "rank_score": 2.169824723442969,
       "rank_reasons": [
         "pop_score=0.97",
-        "m2m_score=0.13",
+        "m2m_score=0.14",
         "credit_score=0.68",
         "liquidity_score=0.87",
-        "early_red_score=0.03",
+        "early_red_score=0.05",
         "penalty=0.45"
       ],
       "flags": [
@@ -350,16 +350,16 @@
       ],
       "metrics": {
         "buffer_dollars": 9.680343900408063,
-        "short_delta": -0.20539509520579224,
+        "short_delta": -0.20529838310849358,
         "credit_to_width_ratio": 0.20499999999999985
       },
       "mode": "income",
       "score_card": {
         "POP Fit": 97,
-        "M2M Distance": 13,
+        "M2M Distance": 14,
         "Credit Quality": 68,
         "Liquidity": 87,
-        "Resilience": 3,
+        "Resilience": 5,
         "Overall": 39
       }
     },
@@ -378,8 +378,8 @@
           "mid": 1.9949999999999999,
           "bid": 1.98,
           "ask": 2.01,
-          "delta": -0.20539509520579224,
-          "iv": 0.51758294921875,
+          "delta": -0.20529838310849358,
+          "iv": 0.5334519311523438,
           "contract_symbol": "NVDA270115P00126000"
         },
         {
@@ -391,8 +391,8 @@
           "mid": 1.01,
           "bid": 1.0,
           "ask": 1.02,
-          "delta": -0.1116275496965562,
-          "iv": 0.5432174584960938,
+          "delta": -0.1114706948387727,
+          "iv": 0.5600629931640625,
           "contract_symbol": "NVDA270115P00120000"
         }
       ],
@@ -400,22 +400,22 @@
       "width": 6.0,
       "max_loss": 5.015000000000001,
       "credit_to_width_ratio": 0.16416666666666666,
-      "pop": 0.7946049047942078,
-      "m2m_flip_price": 132.01278988015838,
-      "m2m_flip_distance_pct": 0.034076303147600115,
+      "pop": 0.7947016168915064,
+      "m2m_flip_price": 131.87339962483384,
+      "m2m_flip_distance_pct": 0.03509620698305809,
       "expiration_breakeven_price": 125.015,
       "expiration_breakeven_distance_pct": 0.08527839558860553,
-      "expected_move": 14.317891233313835,
+      "expected_move": 14.192986988566274,
       "atr": 6.4535626002720425,
       "early_red_pl_score": 0.06666666666666667,
       "exit_50pct_target_credit": 0.49249999999999994,
       "exit_25pct_target_credit": 0.7387499999999999,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 2.027736410886959,
+      "rank_score": 2.0366757015045813,
       "rank_reasons": [
         "pop_score=0.97",
-        "m2m_score=0.14",
+        "m2m_score=0.15",
         "credit_score=0.55",
         "liquidity_score=0.83",
         "early_red_score=0.07",
@@ -426,13 +426,13 @@
       ],
       "metrics": {
         "buffer_dollars": 9.680343900408063,
-        "short_delta": -0.20539509520579224,
+        "short_delta": -0.20529838310849358,
         "credit_to_width_ratio": 0.16416666666666666
       },
       "mode": "income",
       "score_card": {
         "POP Fit": 97,
-        "M2M Distance": 14,
+        "M2M Distance": 15,
         "Credit Quality": 55,
         "Liquidity": 83,
         "Resilience": 7,
@@ -454,8 +454,8 @@
           "mid": 8.2,
           "bid": 7.6,
           "ask": 8.8,
-          "delta": -0.2051344526119543,
-          "iv": 0.6126137371826172,
+          "delta": -0.2050228587912888,
+          "iv": 0.6314734118652343,
           "contract_symbol": "AMD270115P00430000"
         },
         {
@@ -467,8 +467,8 @@
           "mid": 6.1,
           "bid": 5.55,
           "ask": 6.65,
-          "delta": -0.15948172806942007,
-          "iv": 0.6198768481445314,
+          "delta": -0.15928910506983218,
+          "iv": 0.6389196264648438,
           "contract_symbol": "AMD270115P00420000"
         }
       ],
@@ -476,22 +476,22 @@
       "width": 10.0,
       "max_loss": 7.9,
       "credit_to_width_ratio": 0.20999999999999996,
-      "pop": 0.7948655473880457,
-      "m2m_flip_price": 454.2463116957806,
-      "m2m_flip_distance_pct": 0.03974987122379466,
+      "pop": 0.7949771412087112,
+      "m2m_flip_price": 453.79349570767954,
+      "m2m_flip_distance_pct": 0.0407070977321679,
       "expiration_breakeven_price": 427.9,
       "expiration_breakeven_distance_pct": 0.0954444328465531,
-      "expected_move": 58.879291406005756,
+      "expected_move": 58.765542616899516,
       "atr": 27.726427350725448,
       "early_red_pl_score": 0.06666666666666667,
       "exit_50pct_target_credit": 1.0499999999999998,
       "exit_25pct_target_credit": 1.5749999999999997,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.5172342404908712,
+      "rank_score": 1.5233412978498504,
       "rank_reasons": [
         "pop_score=0.97",
-        "m2m_score=0.14",
+        "m2m_score=0.15",
         "credit_score=0.70",
         "liquidity_score=0.00",
         "early_red_score=0.07",
@@ -502,13 +502,13 @@
       ],
       "metrics": {
         "buffer_dollars": 41.589641026088174,
-        "short_delta": -0.2051344526119543,
+        "short_delta": -0.2050228587912888,
         "credit_to_width_ratio": 0.20999999999999996
       },
       "mode": "income",
       "score_card": {
         "POP Fit": 97,
-        "M2M Distance": 14,
+        "M2M Distance": 15,
         "Credit Quality": 70,
         "Liquidity": 0,
         "Resilience": 7,
@@ -530,8 +530,8 @@
           "mid": 8.2,
           "bid": 7.6,
           "ask": 8.8,
-          "delta": -0.2051344526119543,
-          "iv": 0.6126137371826172,
+          "delta": -0.2050228587912888,
+          "iv": 0.6314734118652343,
           "contract_symbol": "AMD270115P00430000"
         },
         {
@@ -543,8 +543,8 @@
           "mid": 6.1,
           "bid": 5.55,
           "ask": 6.65,
-          "delta": -0.15948172806942007,
-          "iv": 0.6198768481445314,
+          "delta": -0.15928910506983218,
+          "iv": 0.6389196264648438,
           "contract_symbol": "AMD270115P00420000"
         }
       ],
@@ -552,22 +552,22 @@
       "width": 10.0,
       "max_loss": 7.9,
       "credit_to_width_ratio": 0.20999999999999996,
-      "pop": 0.7948655473880457,
-      "m2m_flip_price": 454.2463116957806,
-      "m2m_flip_distance_pct": 0.03974987122379466,
+      "pop": 0.7949771412087112,
+      "m2m_flip_price": 453.79349570767954,
+      "m2m_flip_distance_pct": 0.0407070977321679,
       "expiration_breakeven_price": 427.9,
       "expiration_breakeven_distance_pct": 0.0954444328465531,
-      "expected_move": 58.879291406005756,
+      "expected_move": 58.765542616899516,
       "atr": 27.726427350725448,
       "early_red_pl_score": 0.06666666666666667,
       "exit_50pct_target_credit": 1.0499999999999998,
       "exit_25pct_target_credit": 1.5749999999999997,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.5172342404908712,
+      "rank_score": 1.5233412978498504,
       "rank_reasons": [
         "pop_score=0.97",
-        "m2m_score=0.14",
+        "m2m_score=0.15",
         "credit_score=0.70",
         "liquidity_score=0.00",
         "early_red_score=0.07",
@@ -578,13 +578,13 @@
       ],
       "metrics": {
         "buffer_dollars": 41.589641026088174,
-        "short_delta": -0.2051344526119543,
+        "short_delta": -0.2050228587912888,
         "credit_to_width_ratio": 0.20999999999999996
       },
       "mode": "income",
       "score_card": {
         "POP Fit": 97,
-        "M2M Distance": 14,
+        "M2M Distance": 15,
         "Credit Quality": 70,
         "Liquidity": 0,
         "Resilience": 7,
@@ -606,8 +606,8 @@
           "mid": 7.875,
           "bid": 7.55,
           "ask": 8.2,
-          "delta": -0.25634966113716395,
-          "iv": 0.38440557006835935,
+          "delta": -0.25648639934538997,
+          "iv": 0.39624627197265627,
           "contract_symbol": "CAT270115P00547500"
         },
         {
@@ -619,8 +619,8 @@
           "mid": 7.15,
           "bid": 6.75,
           "ask": 7.55,
-          "delta": -0.2392819845069003,
-          "iv": 0.386175571899414,
+          "delta": -0.23938261582466658,
+          "iv": 0.3980773083496094,
           "contract_symbol": "CAT270115P00545000"
         }
       ],
@@ -628,25 +628,25 @@
       "width": 2.5,
       "max_loss": 1.7750000000000004,
       "credit_to_width_ratio": 0.28999999999999987,
-      "pop": 0.743650338862836,
-      "m2m_flip_price": 557.1710168160498,
-      "m2m_flip_distance_pct": 0.02952166523598976,
+      "pop": 0.74351360065461,
+      "m2m_flip_price": 557.0518514737487,
+      "m2m_flip_distance_pct": 0.029729226971018353,
       "expiration_breakeven_price": 546.775,
       "expiration_breakeven_distance_pct": 0.04762940735343306,
-      "expected_move": 46.225142506421264,
+      "expected_move": 46.135397284959474,
       "atr": 16.365709577287948,
-      "early_red_pl_score": 0.18333333333333332,
+      "early_red_pl_score": 0.2,
       "exit_50pct_target_credit": 0.3624999999999998,
       "exit_25pct_target_credit": 0.5437499999999997,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.471648157483118,
+      "rank_score": 1.4931619325280174,
       "rank_reasons": [
         "pop_score=0.72",
         "m2m_score=0.16",
         "credit_score=0.97",
         "liquidity_score=0.03",
-        "early_red_score=0.18",
+        "early_red_score=0.20",
         "penalty=0.70"
       ],
       "flags": [
@@ -655,7 +655,7 @@
       ],
       "metrics": {
         "buffer_dollars": 24.548564365931924,
-        "short_delta": -0.25634966113716395,
+        "short_delta": -0.25648639934538997,
         "credit_to_width_ratio": 0.28999999999999987
       },
       "mode": "income",
@@ -664,7 +664,7 @@
         "M2M Distance": 16,
         "Credit Quality": 97,
         "Liquidity": 3,
-        "Resilience": 18,
+        "Resilience": 20,
         "Overall": 27
       }
     },
@@ -683,8 +683,8 @@
           "mid": 7.875,
           "bid": 7.55,
           "ask": 8.2,
-          "delta": -0.25634966113716395,
-          "iv": 0.38440557006835935,
+          "delta": -0.25648639934538997,
+          "iv": 0.39624627197265627,
           "contract_symbol": "CAT270115P00547500"
         },
         {
@@ -696,8 +696,8 @@
           "mid": 7.15,
           "bid": 6.75,
           "ask": 7.55,
-          "delta": -0.2392819845069003,
-          "iv": 0.386175571899414,
+          "delta": -0.23938261582466658,
+          "iv": 0.3980773083496094,
           "contract_symbol": "CAT270115P00545000"
         }
       ],
@@ -705,25 +705,25 @@
       "width": 2.5,
       "max_loss": 1.7750000000000004,
       "credit_to_width_ratio": 0.28999999999999987,
-      "pop": 0.743650338862836,
-      "m2m_flip_price": 557.1710168160498,
-      "m2m_flip_distance_pct": 0.02952166523598976,
+      "pop": 0.74351360065461,
+      "m2m_flip_price": 557.0518514737487,
+      "m2m_flip_distance_pct": 0.029729226971018353,
       "expiration_breakeven_price": 546.775,
       "expiration_breakeven_distance_pct": 0.04762940735343306,
-      "expected_move": 46.225142506421264,
+      "expected_move": 46.135397284959474,
       "atr": 16.365709577287948,
-      "early_red_pl_score": 0.18333333333333332,
+      "early_red_pl_score": 0.2,
       "exit_50pct_target_credit": 0.3624999999999998,
       "exit_25pct_target_credit": 0.5437499999999997,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.471648157483118,
+      "rank_score": 1.4931619325280174,
       "rank_reasons": [
         "pop_score=0.72",
         "m2m_score=0.16",
         "credit_score=0.97",
         "liquidity_score=0.03",
-        "early_red_score=0.18",
+        "early_red_score=0.20",
         "penalty=0.70"
       ],
       "flags": [
@@ -732,7 +732,7 @@
       ],
       "metrics": {
         "buffer_dollars": 24.548564365931924,
-        "short_delta": -0.25634966113716395,
+        "short_delta": -0.25648639934538997,
         "credit_to_width_ratio": 0.28999999999999987
       },
       "mode": "income",
@@ -741,7 +741,7 @@
         "M2M Distance": 16,
         "Credit Quality": 97,
         "Liquidity": 3,
-        "Resilience": 18,
+        "Resilience": 20,
         "Overall": 27
       }
     },
@@ -760,8 +760,8 @@
           "mid": 5.675,
           "bid": 5.5,
           "ask": 5.85,
-          "delta": -0.2505462300397623,
-          "iv": 0.4181576739501953,
+          "delta": -0.2506342065121846,
+          "iv": 0.43103596313476567,
           "contract_symbol": "TSLA270115P00367500"
         },
         {
@@ -773,8 +773,8 @@
           "mid": 5.050000000000001,
           "bid": 4.9,
           "ask": 5.2,
-          "delta": -0.22733367898264412,
-          "iv": 0.42011077941894537,
+          "delta": -0.2273719750226728,
+          "iv": 0.43305010314941406,
           "contract_symbol": "TSLA270115P00365000"
         }
       ],
@@ -782,19 +782,19 @@
       "width": 2.5,
       "max_loss": 1.8750000000000009,
       "credit_to_width_ratio": 0.24999999999999964,
-      "pop": 0.7494537699602377,
-      "m2m_flip_price": 378.5843929350376,
-      "m2m_flip_distance_pct": 0.023108880147651046,
+      "pop": 0.7493657934878154,
+      "m2m_flip_price": 378.4164751423523,
+      "m2m_flip_distance_pct": 0.023542171650419504,
       "expiration_breakeven_price": 366.875,
       "expiration_breakeven_distance_pct": 0.05332354876729194,
-      "expected_move": 33.044947609709695,
+      "expected_move": 32.98101190411089,
       "atr": 13.125717163085938,
       "early_red_pl_score": 0.016666666666666666,
       "exit_50pct_target_credit": 0.31249999999999956,
       "exit_25pct_target_credit": 0.46874999999999933,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.3969578242276948,
+      "rank_score": 1.4002624239069774,
       "rank_reasons": [
         "pop_score=0.75",
         "m2m_score=0.12",
@@ -809,7 +809,7 @@
       ],
       "metrics": {
         "buffer_dollars": 19.688575744628906,
-        "short_delta": -0.2505462300397623,
+        "short_delta": -0.2506342065121846,
         "credit_to_width_ratio": 0.24999999999999964
       },
       "mode": "income",
@@ -837,8 +837,8 @@
           "mid": 5.675,
           "bid": 5.5,
           "ask": 5.85,
-          "delta": -0.2505462300397623,
-          "iv": 0.4181576739501953,
+          "delta": -0.2506342065121846,
+          "iv": 0.43103596313476567,
           "contract_symbol": "TSLA270115P00367500"
         },
         {
@@ -850,8 +850,8 @@
           "mid": 5.050000000000001,
           "bid": 4.9,
           "ask": 5.2,
-          "delta": -0.22733367898264412,
-          "iv": 0.42011077941894537,
+          "delta": -0.2273719750226728,
+          "iv": 0.43305010314941406,
           "contract_symbol": "TSLA270115P00365000"
         }
       ],
@@ -859,19 +859,19 @@
       "width": 2.5,
       "max_loss": 1.8750000000000009,
       "credit_to_width_ratio": 0.24999999999999964,
-      "pop": 0.7494537699602377,
-      "m2m_flip_price": 378.5843929350376,
-      "m2m_flip_distance_pct": 0.023108880147651046,
+      "pop": 0.7493657934878154,
+      "m2m_flip_price": 378.4164751423523,
+      "m2m_flip_distance_pct": 0.023542171650419504,
       "expiration_breakeven_price": 366.875,
       "expiration_breakeven_distance_pct": 0.05332354876729194,
-      "expected_move": 33.044947609709695,
+      "expected_move": 32.98101190411089,
       "atr": 13.125717163085938,
       "early_red_pl_score": 0.016666666666666666,
       "exit_50pct_target_credit": 0.31249999999999956,
       "exit_25pct_target_credit": 0.46874999999999933,
       "est_days_to_50pct": 7,
       "est_days_to_25pct": 3,
-      "rank_score": 1.3969578242276948,
+      "rank_score": 1.4002624239069774,
       "rank_reasons": [
         "pop_score=0.75",
         "m2m_score=0.12",
@@ -886,7 +886,7 @@
       ],
       "metrics": {
         "buffer_dollars": 19.688575744628906,
-        "short_delta": -0.2505462300397623,
+        "short_delta": -0.2506342065121846,
         "credit_to_width_ratio": 0.24999999999999964
       },
       "mode": "income",
@@ -926,7 +926,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T23:18:16.930753"
+        "timestamp": "2026-12-31T00:33:05.987238"
       },
       "flags": [
         "wide spread on C 482.5: 24.7%"
@@ -957,7 +957,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T23:18:16.931309"
+        "timestamp": "2026-12-31T00:33:05.987819"
       },
       "flags": [
         "wide spread on C 482.5: 24.7%"
@@ -969,7 +969,7 @@
       "expiration": "2027-01-15",
       "valid": false,
       "reasons": [
-        "resilience 0.03 at or below hard-reject floor 0.10"
+        "resilience 0.05 at or below hard-reject floor 0.10"
       ],
       "fresh_credit": null,
       "credit_drift_pct": null,
@@ -988,7 +988,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T23:18:16.931827"
+        "timestamp": "2026-12-31T00:33:05.988360"
       },
       "flags": []
     },
@@ -1017,7 +1017,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T23:18:16.932302"
+        "timestamp": "2026-12-31T00:33:05.988834"
       },
       "flags": []
     },
@@ -1046,7 +1046,7 @@
           "bb_width_avg": 0.08340130735949464,
           "trend_state": "chop"
         },
-        "timestamp": "2026-12-30T23:18:16.932806"
+        "timestamp": "2026-12-31T00:33:05.989311"
       },
       "flags": []
     }
